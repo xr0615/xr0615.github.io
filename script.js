@@ -1,126 +1,90 @@
-
-/* =====================================
-   XCYL MYRRH - PORTFOLIO INTERACTIONS
-===================================== */
-
+// =========================
 // MOBILE NAVIGATION
+// =========================
 
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
+const menuButton = document.querySelector(".menu-toggle");
+const nav = document.querySelector(".nav-links");
 
-if (menuToggle && navLinks) {
+if (menuButton && nav) {
 
-    menuToggle.addEventListener("click", () => {
+  menuButton.addEventListener("click", () => {
 
-        const isOpen = navLinks.classList.toggle("open");
+    const isOpen = nav.classList.toggle("is-open");
 
-        menuToggle.setAttribute("aria-expanded", isOpen);
+    menuButton.setAttribute(
+      "aria-expanded",
+      String(isOpen)
+    );
+
+    menuButton.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation" : "Open navigation"
+    );
+
+  });
+
+  // Close menu after clicking a navigation link
+
+  nav.querySelectorAll("a").forEach((link) => {
+
+    link.addEventListener("click", () => {
+
+      nav.classList.remove("is-open");
+
+      menuButton.setAttribute("aria-expanded", "false");
+
+      menuButton.setAttribute(
+        "aria-label",
+        "Open navigation"
+      );
 
     });
 
-    // Close menu after clicking a navigation link
-
-    navLinks.querySelectorAll("a").forEach(link => {
-
-        link.addEventListener("click", () => {
-
-            navLinks.classList.remove("open");
-
-            menuToggle.setAttribute("aria-expanded", "false");
-
-        });
-
-    });
+  });
 
 }
 
 
-// PORTFOLIO FILTERS
+// =========================
+// SCROLL REVEAL ANIMATION
+// =========================
 
-const filterButtons = document.querySelectorAll(".filter-btn");
-const projectCards = document.querySelectorAll(".project-card");
+const revealItems = document.querySelectorAll(
+  ".section-kicker, .section-heading, .service-card, .client-group, .work-feature, .project-card, .toolkit-image"
+);
 
-filterButtons.forEach(button => {
+if ("IntersectionObserver" in window) {
 
-    button.addEventListener("click", () => {
+  const observer = new IntersectionObserver(
 
-        // Remove active state from all buttons
+    (entries, currentObserver) => {
 
-        filterButtons.forEach(btn => {
-            btn.classList.remove("active");
-        });
+      entries.forEach((entry) => {
 
-        // Activate selected button
+        if (entry.isIntersecting) {
 
-        button.classList.add("active");
+          entry.target.classList.add("is-visible");
 
-        const selectedFilter = button.dataset.filter;
-
-        // Filter projects
-
-        projectCards.forEach(card => {
-
-            const category = card.dataset.category;
-
-            if (
-                selectedFilter === "all" ||
-                selectedFilter === category
-            ) {
-
-                card.classList.remove("hidden");
-
-            } else {
-
-                card.classList.add("hidden");
-
-            }
-
-        });
-
-    });
-
-});
-
-
-// AUTOMATIC COPYRIGHT YEAR
-
-const yearElement = document.getElementById("year");
-
-if (yearElement) {
-
-    yearElement.textContent = new Date().getFullYear();
-
-}
-
-
-// SMOOTH SCROLLING
-
-document.querySelectorAll('a[href^="#"]').forEach(link => {
-
-    link.addEventListener("click", function(event) {
-
-        const targetID = this.getAttribute("href");
-
-        const target = document.querySelector(targetID);
-
-        if (target) {
-
-            event.preventDefault();
-
-            target.scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
+          currentObserver.unobserve(entry.target);
 
         }
 
-    });
+      });
 
-});
+    },
 
+    {
+      threshold: 0.12
+    }
 
-// CONSOLE MESSAGE
+  );
 
-console.log(
-    "Welcome to Xcyl Myrrh's Creative Portfolio!"
-);
+  revealItems.forEach((item) => {
+
+    item.classList.add("reveal");
+
+    observer.observe(item);
+
+  });
+
+}
