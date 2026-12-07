@@ -263,33 +263,12 @@ button {
 /* MARQUEE */
 
 .marquee {
-    padding: 20px 0;
-    overflow: hidden;
-    white-space: nowrap;
-    background: var(--accent);
-    color: #17131e;
-    font-weight: 700;
-    font-size: 12px;
-    letter-spacing: 3px;
+    background: red !important;
 }
 
-.marquee-track {
-    display: flex;
-    width: max-content;
-    animation: moveText 1000000s linear infinite;
+.marquee div {
+    animation: none !important;
 }
-
-.marquee-track span {
-    display: block;
-    flex-shrink: 0;
-    width: max-content;
-    padding-right: 30px;
-}
-
-@keyframes moveText {
-    to {
-        transform: translateX(-50%);
-    }
    
 /* ABOUT */
 
