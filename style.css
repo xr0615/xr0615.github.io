@@ -483,22 +483,40 @@ img {
     border: 1px solid #e4ebdf;
     padding: 22px 15px;
     text-align: center;
-    border-radius: 10px;
+    border-radius: 12px;
     font-size: 14px;
     font-weight: 700;
     color: var(--dark-green);
-    transition: .3s;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.03);
 }
 
+/* Hover Effect */
 .tool-item:hover {
-    background: var(--light-green);
-    transform: translateY(-4px);
+    background: #174D32;
+    color: white;
+    border-color: #174D32;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(23, 77, 50, 0.18);
 }
 
+/* Icon Styling */
 .tool-item span {
     color: var(--sage);
     font-size: 20px;
     margin-right: 8px;
+    transition: color 0.3s ease;
+}
+
+/* Icon turns white on hover */
+.tool-item:hover span {
+    color: white;
+}
+
+/* Click Effect */
+.tool-item:active {
+    transform: translateY(-2px) scale(0.97);
 }
 
 /* WORK */
