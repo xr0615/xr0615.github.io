@@ -4,211 +4,248 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Xcyl Myrrh | Portfolio</title>
+    <meta name="description" content="Xcyl Myrrh - Social Media Manager and Video Editor Portfolio">
+    <title>Xcyl Myrrh | Creative Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <header class="header">
-        <a href="#home" class="logo">XM.</a>
+<!-- NAVIGATION -->
+<header class="navbar">
+    <a href="#home" class="logo">XM<span>.</span></a>
 
-        <button class="menu-btn" id="menuBtn">☰</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+    </button>
 
-        <nav id="navigation">
-            <a href="#services">SERVICES</a>
-            <a href="#clients">CLIENTS</a>
-            <a href="#tools">TOOLS</a>
-            <a href="#work">WORK</a>
-            <a href="#contact">CONTACT</a>
-        </nav>
-    </header>
+    <nav id="navMenu">
+        <a href="#services">Services</a>
+        <a href="#clients">Clients</a>
+        <a href="#tools">Tools</a>
+        <a href="#work">Work</a>
+        <a href="#contact" class="nav-contact">Let's Talk ↗</a>
+    </nav>
+</header>
 
-    <main>
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="eyebrow">SOCIAL MEDIA MANAGER • VIDEO EDITOR</span>
 
-        <section class="hero" id="home">
-            <div class="hero-text">
-                <p class="small-title">HELLO, I'M XCyl MYRRH</p>
-                <h1>CREATIVE IDEAS.<br><span>MEANINGFUL</span><br>CONNECTIONS.</h1>
-                <p class="description">
-                    Social Media Manager, Video Editor, Graphic Designer,
-                    and Licensed Civil Engineer helping brands build
-                    meaningful connections through creative content.
-                </p>
+        <h1>Creating content<br>
+            that <span>connects.</span>
+        </h1>
 
-                <a href="#work" class="main-btn">VIEW MY WORK ↗</a>
+        <p>
+            Hi, I'm <strong>Xcyl Myrrh.</strong> I help brands and businesses
+            show up online through thoughtful content, engaging videos,
+            and strategic social media management.
+        </p>
 
-                <p class="location">BASED IN THE PHILIPPINES</p>
+        <div class="hero-buttons">
+            <a href="#work" class="btn-primary">Explore My Work ↗</a>
+            <a href="#contact" class="btn-secondary">Get in Touch</a>
+        </div>
+
+        <div class="hero-note">
+            <span class="availability-dot"></span>
+            Available for new opportunities
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <!-- Replace profile.jpg with your own picture -->
+        <div class="image-frame">
+            <img src="images/profile.jpg" alt="Xcyl Myrrh - Profile Picture">
+        </div>
+        <div class="image-caption">
+            <span>YOUR CREATIVE PARTNER</span>
+            <strong>Let's create something meaningful.</strong>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services" id="services">
+    <div class="section-heading">
+        <span class="eyebrow">WHAT I DO</span>
+        <h2>SERVICES<span>.</span></h2>
+        <p>Creative support to help your brand grow and stand out.</p>
+    </div>
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <span class="service-number">01</span>
+            <div class="service-icon">✳</div>
+            <h3>Social Media Management</h3>
+            <p>Content planning, scheduling, publishing, and account management to build a consistent online presence.</p>
+            <span class="service-tag">Strategy & Management</span>
+        </div>
+
+        <div class="service-card">
+            <span class="service-number">02</span>
+            <div class="service-icon">▶</div>
+            <h3>Video Editing</h3>
+            <p>Engaging short-form and long-form videos designed to capture attention and keep audiences watching.</p>
+            <span class="service-tag">Short & Long Form</span>
+        </div>
+
+        <div class="service-card">
+            <span class="service-number">03</span>
+            <div class="service-icon">✎</div>
+            <h3>Content Creation</h3>
+            <p>Creative graphics, captions, content calendars, and visual storytelling that reflect your brand.</p>
+            <span class="service-tag">Creative Content</span>
+        </div>
+
+        <div class="service-card">
+            <span class="service-number">04</span>
+            <div class="service-icon">◉</div>
+            <h3>Podcast Management</h3>
+            <p>Podcast editing, repurposing, clip creation, and content distribution across digital platforms.</p>
+            <span class="service-tag">Podcast Production</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="section clients" id="clients">
+    <div class="section-heading">
+        <span class="eyebrow">TRUSTED COLLABORATIONS</span>
+        <h2>CLIENTS I'VE WORKED WITH<span>.</span></h2>
+        <p>Helping businesses, creators, and brands bring their ideas to life.</p>
+    </div>
+
+    <div class="client-grid">
+        <div class="client-card">
+            <span class="client-placeholder">BWC</span>
+            <p>BWC</p>
+        </div>
+
+        <div class="client-card">
+            <span class="client-placeholder">TF</span>
+            <p>Trademark Factory</p>
+        </div>
+
+        <div class="client-card">
+            <span class="client-placeholder">ML</span>
+            <p>The Mumpreneur Lawyer</p>
+        </div>
+
+        <div class="client-card">
+            <span class="client-placeholder">LX</span>
+            <p>Lexgen</p>
+        </div>
+
+        <div class="client-card">
+            <span class="client-placeholder">AB</span>
+            <p>AI Business Lawyer</p>
+        </div>
+    </div>
+</section>
+
+<!-- TOOLS -->
+<section class="section tools" id="tools">
+    <div class="section-heading">
+        <span class="eyebrow">MY CREATIVE TOOLKIT</span>
+        <h2>TOOLS<span>.</span></h2>
+        <p>Platforms and tools I use to bring ideas to life.</p>
+    </div>
+
+    <div class="tools-grid">
+        <div class="tool-item"><span>✦</span> Canva</div>
+        <div class="tool-item"><span>▶</span> CapCut</div>
+        <div class="tool-item"><span>◉</span> Descript</div>
+        <div class="tool-item"><span>▣</span> Meta Business Suite</div>
+        <div class="tool-item"><span>◈</span> Buffer</div>
+        <div class="tool-item"><span>✳</span> Metricool</div>
+        <div class="tool-item"><span>▤</span> Notion</div>
+        <div class="tool-item"><span>◫</span> Frame.io</div>
+        <div class="tool-item"><span>◉</span> Riverside</div>
+        <div class="tool-item"><span>✧</span> Castmagic</div>
+        <div class="tool-item"><span>▣</span> Slack</div>
+        <div class="tool-item"><span>▤</span> Google Workspace</div>
+    </div>
+</section>
+
+<!-- WORK -->
+<section class="section work" id="work">
+    <div class="section-heading">
+        <span class="eyebrow">SELECTED PROJECTS</span>
+        <h2>WORK<span>.</span></h2>
+        <p>A collection of content, videos, and creative projects.</p>
+    </div>
+
+    <div class="work-grid">
+
+        <div class="work-card">
+            <div class="work-image">
+                <img src="images/work1.jpg" alt="Social media content project">
+                <span class="work-category">SOCIAL MEDIA</span>
             </div>
-
-            <div class="hero-photo">
-                <img src="images/profile.jpg" alt="My Profile Picture">
-                <div class="photo-caption">CREATING WITH PURPOSE ✳</div>
-                <div class="experience">
-                    <strong>3+</strong>
-                    <span>YEARS OF<br>CREATIVE EXPERIENCE</span>
-                </div>
+            <div class="work-info">
+                <h3>Social Media Content</h3>
+                <p>Content creation • Graphics • Captions</p>
             </div>
-        </section>
+        </div>
 
-        <section class="section" id="services">
-            <div class="section-heading">
-                <p>01 / WHAT I DO</p>
-                <h2>SERVICES<span>.</span></h2>
-                <p>Creative solutions to help your brand grow.</p>
+        <div class="work-card">
+            <div class="work-image">
+                <img src="images/work2.jpg" alt="Video editing project">
+                <span class="work-category">VIDEO EDITING</span>
             </div>
-
-            <div class="service-grid">
-                <div class="service-card">
-                    <span>01</span>
-                    <h3>Social Media Management</h3>
-                    <p>Content planning, scheduling, captions, and social media management.</p>
-                </div>
-
-                <div class="service-card">
-                    <span>02</span>
-                    <h3>Video Editing</h3>
-                    <p>Short-form videos, podcast clips, interviews, and long-form content.</p>
-                </div>
-
-                <div class="service-card">
-                    <span>03</span>
-                    <h3>Graphic Design</h3>
-                    <p>Social media graphics, YouTube thumbnails, and branded materials.</p>
-                </div>
-
-                <div class="service-card">
-                    <span>04</span>
-                    <h3>Virtual Assistance</h3>
-                    <p>Content organization, research, administrative, and creative support.</p>
-                </div>
+            <div class="work-info">
+                <h3>Short-Form Videos</h3>
+                <p>Reels • Shorts • Content Repurposing</p>
             </div>
-        </section>
+        </div>
 
-        <section class="section clients-section" id="clients">
-            <div class="section-heading">
-                <p>02 / COLLABORATIONS</p>
-                <h2>CLIENTS I'VE WORKED WITH<span>.</span></h2>
-                <p>Supporting brands and businesses across different industries.</p>
+        <div class="work-card">
+            <div class="work-image">
+                <img src="images/work3.jpg" alt="Podcast management project">
+                <span class="work-category">PODCAST</span>
             </div>
-
-            <div class="client-grid">
-                <div class="client">BWC</div>
-                <div class="client">BIG EL'S GYM</div>
-                <div class="client">PHOTOBIZX</div>
-                <div class="client">MAULUDI EMPOWERMENT</div>
+            <div class="work-info">
+                <h3>Podcast Production</h3>
+                <p>Editing • Clip Hunting • Publishing</p>
             </div>
-        </section>
+        </div>
 
-        <section class="section tools-section" id="tools">
-            <div class="section-heading">
-                <p>03 / MY CREATIVE TOOLKIT</p>
-                <h2>TOOLS<span>.</span></h2>
-                <p>Platforms I use to create, manage, and organize content.</p>
-            </div>
+    </div>
 
-            <div class="tools-grid">
-                <div class="tool">CANVA</div>
-                <div class="tool">CAPCUT</div>
-                <div class="tool">DESCRIPT</div>
-                <div class="tool">RIVERSIDE</div>
-                <div class="tool">METRICOOL</div>
-                <div class="tool">BUFFER</div>
-                <div class="tool">CHATGPT</div>
-                <div class="tool">NOTION</div>
-                <div class="tool">META BUSINESS SUITE</div>
-                <div class="tool">YOUTUBE STUDIO</div>
-            </div>
-        </section>
+    <p class="work-note">Replace the sample images with screenshots, thumbnails, and actual projects from your portfolio.</p>
+</section>
 
-        <section class="section" id="work">
-            <div class="section-heading">
-                <p>04 / SELECTED PROJECTS</p>
-                <h2>WORK<span>.</span></h2>
-                <p>A selection of my creative projects and content.</p>
-            </div>
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+    <span class="eyebrow">HAVE A PROJECT IN MIND?</span>
+    <h2>LET'S CREATE<br>SOMETHING <span>GREAT.</span></h2>
+    <p>Looking for someone to help with your content and social media? I'd love to hear from you.</p>
 
-            <div class="filters">
-                <button class="filter active" data-filter="all">ALL</button>
-                <button class="filter" data-filter="video">VIDEO EDITING</button>
-                <button class="filter" data-filter="design">GRAPHIC DESIGN</button>
-                <button class="filter" data-filter="social">SOCIAL MEDIA</button>
-            </div>
+    <a href="mailto:YOUR-EMAIL@example.com" class="btn-light">
+        Let's Work Together ↗
+    </a>
 
-            <div class="work-grid">
+    <div class="contact-links">
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer">Upwork ↗</a>
+        <a href="mailto:YOUR-EMAIL@example.com">Email ↗</a>
+    </div>
+</section>
 
-                <div class="work-card" data-category="video">
-                    <img src="images/work1.jpg" alt="Video editing project">
-                    <h3>Short-Form Video Editing</h3>
-                    <p>Reels, Shorts and TikTok</p>
-                </div>
+<!-- FOOTER -->
+<footer>
+    <a href="#home" class="logo">XM<span>.</span></a>
+    <p>© <span id="year"></span> Xcyl Myrrh. All rights reserved.</p>
+    <a href="#home">Back to top ↑</a>
+</footer>
 
-                <div class="work-card" data-category="video">
-                    <img src="images/work2.jpg" alt="Podcast editing project">
-                    <h3>Podcast Video Editing</h3>
-                    <p>Interviews and podcast clips</p>
-                </div>
-
-                <div class="work-card" data-category="design">
-                    <img src="images/work3.jpg" alt="Graphic design project">
-                    <h3>Social Media Graphics</h3>
-                    <p>Branded visual content</p>
-                </div>
-
-                <div class="work-card" data-category="design">
-                    <img src="images/work4.jpg" alt="Thumbnail design">
-                    <h3>YouTube Thumbnails</h3>
-                    <p>Creative thumbnail designs</p>
-                </div>
-
-                <div class="work-card" data-category="social">
-                    <img src="images/work5.jpg" alt="Social media calendar">
-                    <h3>Content Calendars</h3>
-                    <p>Planning and scheduling</p>
-                </div>
-
-                <div class="work-card" data-category="social">
-                    <img src="images/work6.jpg" alt="Social media content">
-                    <h3>Social Media Content</h3>
-                    <p>Captions and publishing</p>
-                </div>
-
-            </div>
-        </section>
-
-        <section class="contact-section" id="contact">
-            <p>05 / LET'S WORK TOGETHER</p>
-            <h2>LET'S CREATE<br>SOMETHING <span>MEANINGFUL.</span></h2>
-            <p>Have a project in mind? Let's make something great together.</p>
-
-            <a href="mailto:YOUR_EMAIL@gmail.com" class="contact-btn">
-                SEND ME AN EMAIL ↗
-            </a>
-
-            <div class="contact-info">
-                <div>
-                    <small>EMAIL</small>
-                    <p>YOUR_EMAIL@gmail.com</p>
-                </div>
-                <div>
-                    <small>LOCATION</small>
-                    <p>Philippines</p>
-                </div>
-                <div>
-                    <small>PORTFOLIO</small>
-                    <p>Creative Professional</p>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer>
-        <a href="#home" class="logo">XM.</a>
-        <p>Designed with intention. Created with purpose.</p>
-        <p>© 2026 Xcyl Myrrh</p>
-    </footer>
-
-    <script src="script.js"></script>
-
+<script src="script.js"></script>
 </body>
 </html>
