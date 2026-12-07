@@ -225,6 +225,50 @@ img {
     color: var(--dark-green);
 }
 
+/* HERO STATISTICS */
+.hero-stats {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-top: 35px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.stat-item strong {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #6B9F70;
+    line-height: 1;
+}
+
+.stat-item span {
+    font-size: 0.85rem;
+    color: #666;
+    font-weight: 500;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .stat-item strong {
+        font-size: 1.8rem;
+    }
+
+    .stat-item span {
+        font-size: 0.75rem;
+    }
+}
+
 /* HERO TEXT SPACING */
 .hero-content h1 {
     line-height: 1.25;
