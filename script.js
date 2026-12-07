@@ -1,79 +1,54 @@
 
-/* =========================
-   MOBILE NAVIGATION
-========================= */
+// MOBILE MENU
 
-const menuToggle = document.getElementById("menuToggle");
-const navMenu = document.getElementById("navMenu");
+const menuBtn = document.getElementById("menuBtn");
+const navigation = document.getElementById("navigation");
 
-menuToggle.addEventListener("click", function () {
-    navMenu.classList.toggle("show");
+menuBtn.addEventListener("click", function() {
+    navigation.classList.toggle("show");
 
-    menuToggle.textContent =
-        navMenu.classList.contains("show") ? "✕" : "☰";
+    if (navigation.classList.contains("show")) {
+        menuBtn.textContent = "✕";
+    } else {
+        menuBtn.textContent = "☰";
+    }
 });
 
-// Close menu after clicking a navigation link
+// CLOSE MENU AFTER CLICKING A LINK
 
-const navLinks = navMenu.querySelectorAll("a");
+const navLinks = navigation.querySelectorAll("a");
 
-navLinks.forEach(function (link) {
-    link.addEventListener("click", function () {
-        navMenu.classList.remove("show");
-        menuToggle.textContent = "☰";
+navLinks.forEach(function(link) {
+    link.addEventListener("click", function() {
+        navigation.classList.remove("show");
+        menuBtn.textContent = "☰";
     });
 });
 
+// PORTFOLIO FILTER
 
-/* =========================
-   PORTFOLIO FILTERS
-========================= */
-
-const filterButtons = document.querySelectorAll(".filter-btn");
+const filterButtons = document.querySelectorAll(".filter");
 const workCards = document.querySelectorAll(".work-card");
 
-filterButtons.forEach(function (button) {
+filterButtons.forEach(function(button) {
+    button.addEventListener("click", function() {
 
-    button.addEventListener("click", function () {
-
-        // Remove active class from all buttons
-
-        filterButtons.forEach(function (btn) {
+        filterButtons.forEach(function(btn) {
             btn.classList.remove("active");
         });
 
-        // Activate selected button
-
         button.classList.add("active");
 
-        const selectedFilter = button.dataset.filter;
+        const selectedCategory = button.getAttribute("data-filter");
 
-        // Show matching projects
+        workCards.forEach(function(card) {
+            const category = card.getAttribute("data-category");
 
-        workCards.forEach(function (card) {
-
-            const category = card.dataset.category;
-
-            if (
-                selectedFilter === "all" ||
-                category === selectedFilter
-            ) {
+            if (selectedCategory === "all" || category === selectedCategory) {
                 card.classList.remove("hide");
             } else {
                 card.classList.add("hide");
             }
-
         });
-
     });
-
 });
-
-
-/* =========================
-   AUTOMATIC COPYRIGHT YEAR
-========================= */
-
-const yearElement = document.getElementById("year");
-
-yearElement.textContent = new Date().getFullYear();
