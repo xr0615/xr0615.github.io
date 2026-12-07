@@ -4,237 +4,368 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Social Media Manager, Video Editor and Graphic Designer Portfolio">
-    <title>Your Name | Creative Portfolio</title>
+
+    <title>Xcyl Myrrh | Creative Portfolio</title>
+
+    <meta name="description" content="Social Media Manager, Video Editor and Graphic Designer portfolio.">
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <!-- NAVIGATION -->
-    <header class="navbar">
-        <a href="#home" class="logo">MY<span>PORTFOLIO.</span></a>
+<!-- NAVIGATION -->
+<header class="header">
+    <nav class="navbar container">
 
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <a href="#home" class="logo">
+            xcyl<span>.</span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
             ☰
         </button>
 
-        <nav id="navMenu">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#portfolio">Portfolio</a>
-            <a href="#contact" class="nav-button">Let's Talk</a>
-        </nav>
-    </header>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact" class="nav-contact">Let's Talk ↗</a></li>
+        </ul>
 
-    <main>
-        <!-- HERO SECTION -->
-        <section class="hero" id="home">
-            <div class="hero-content">
-                <p class="eyebrow">HELLO, I'M A CREATIVE PROFESSIONAL</p>
+    </nav>
+</header>
 
-                <h1>
-                    Turning ideas into
-                    <span>meaningful content.</span>
-                </h1>
 
-                <p class="hero-description">
-                    I'm a Social Media Manager, Video Editor and Graphic Designer
-                    helping businesses build their online presence through
-                    creative content and strategic storytelling.
-                </p>
+<!-- HERO SECTION -->
+<section class="hero container" id="home">
 
-                <div class="hero-buttons">
-                    <a href="#portfolio" class="btn primary-btn">View My Work</a>
-                    <a href="#contact" class="btn secondary-btn">Get In Touch</a>
-                </div>
+    <div class="hero-content">
 
-                <div class="hero-skills">
-                    <span>Social Media Management</span>
-                    <span>Video Editing</span>
-                    <span>Graphic Design</span>
-                </div>
-            </div>
+        <p class="eyebrow">
+            ✳ HELLO, I'M XCyl MYRRH
+        </p>
 
-            <div class="hero-image">
-                <div class="image-frame">
-                    <img src="images/profile.jpg"
-                         alt="Your profile photo"
-                         onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder');">
-                    <span class="photo-placeholder">YOUR PHOTO</span>
-                </div>
-                <div class="floating-note">
-                    <span>✳</span>
-                    Creative minds, meaningful results.
-                </div>
-            </div>
-        </section>
+        <h1>
+            Creative minds.<br>
+            Strategic <span>ideas.</span><br>
+            Meaningful results.
+        </h1>
 
-        <!-- INTRO STRIP -->
-        <section class="marquee">
-            <div class="marquee-track">
-                <span>SOCIAL MEDIA MANAGEMENT ✳ VIDEO EDITING ✳ GRAPHIC DESIGN ✳ CONTENT STRATEGY ✳ </span>
-                <span aria-hidden="true">SOCIAL MEDIA MANAGEMENT ✳ VIDEO EDITING ✳ GRAPHIC DESIGN ✳ CONTENT STRATEGY ✳ </span>
-            </div>
-        </section>
+        <p class="hero-description">
+            I help brands show up, stand out, and connect with their audience through thoughtful social media management, engaging video content, and creative design.
+        </p>
 
-        <!-- ABOUT -->
-        <section class="section about" id="about">
-            <div class="section-heading">
-                <p class="eyebrow">GET TO KNOW ME</p>
-                <h2>A little about <span>myself.</span></h2>
-            </div>
-
-            <div class="about-content">
-                <div>
-                    <h3>Creativity meets strategy.</h3>
-                </div>
-
-                <div>
-                    <p>
-                        I am a creative professional with experience in social
-                        media management, video editing, and graphic design.
-                        I enjoy helping brands communicate their message through
-                        engaging visuals and thoughtful content.
-                    </p>
-                    <p>
-                        With a background in Civil Engineering, I bring
-                        organization, attention to detail, and problem-solving
-                        skills into every creative project.
-                    </p>
-                    <a href="#contact" class="text-link">Let's work together ↗</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- SERVICES -->
-        <section class="section services" id="services">
-            <div class="section-heading">
-                <p class="eyebrow">WHAT I DO</p>
-                <h2>Services I <span>offer.</span></h2>
-            </div>
-
-            <div class="service-grid">
-                <article class="service-card">
-                    <span class="service-number">01</span>
-                    <div class="service-icon">✳</div>
-                    <h3>Social Media Management</h3>
-                    <p>
-                        Content planning, scheduling, captions, social media
-                        calendars, and platform management.
-                    </p>
-                </article>
-
-                <article class="service-card">
-                    <span class="service-number">02</span>
-                    <div class="service-icon">▶</div>
-                    <h3>Video Editing</h3>
-                    <p>
-                        Short-form videos, Reels, TikToks, YouTube Shorts,
-                        podcast clips, and long-form editing.
-                    </p>
-                </article>
-
-                <article class="service-card">
-                    <span class="service-number">03</span>
-                    <div class="service-icon">✎</div>
-                    <h3>Graphic Design</h3>
-                    <p>
-                        Social media graphics, thumbnails, promotional
-                        materials, and branded visual content.
-                    </p>
-                </article>
-            </div>
-        </section>
-
-        <!-- PORTFOLIO -->
-        <section class="section portfolio" id="portfolio">
-            <div class="section-heading">
-                <p class="eyebrow">SELECTED PROJECTS</p>
-                <h2>My creative <span>works.</span></h2>
-                <p>Some projects that showcase my skills and creativity.</p>
-            </div>
-
-            <div class="portfolio-grid">
-                <a href="#contact" class="portfolio-card">
-                    <div class="portfolio-image portfolio-one">
-                        <span>01 / SOCIAL MEDIA</span>
-                    </div>
-                    <h3>Social Media Content</h3>
-                    <p>Content Creation & Management</p>
-                </a>
-
-                <a href="#contact" class="portfolio-card">
-                    <div class="portfolio-image portfolio-two">
-                        <span>02 / VIDEO EDITING</span>
-                    </div>
-                    <h3>Short-Form Videos</h3>
-                    <p>Reels, Shorts & TikTok</p>
-                </a>
-
-                <a href="#contact" class="portfolio-card">
-                    <div class="portfolio-image portfolio-three">
-                        <span>03 / GRAPHIC DESIGN</span>
-                    </div>
-                    <h3>Visual Design</h3>
-                    <p>Graphics & Thumbnails</p>
-                </a>
-
-                <a href="#contact" class="portfolio-card">
-                    <div class="portfolio-image portfolio-four">
-                        <span>04 / BRANDING</span>
-                    </div>
-                    <h3>Creative Projects</h3>
-                    <p>Branding & Visual Identity</p>
-                </a>
-            </div>
-        </section>
-
-        <!-- TOOLS -->
-        <section class="section tools">
-            <div class="section-heading">
-                <p class="eyebrow">MY TOOLKIT</p>
-                <h2>Tools I <span>work with.</span></h2>
-            </div>
-
-            <div class="tools-list">
-                <span>Canva</span>
-                <span>CapCut</span>
-                <span>Descript</span>
-                <span>Riverside</span>
-                <span>Metricool</span>
-                <span>Buffer</span>
-                <span>Meta Business Suite</span>
-                <span>YouTube Studio</span>
-                <span>Notion</span>
-                <span>ChatGPT</span>
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section class="contact" id="contact">
-            <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
-            <h2>Let's create something <span>meaningful.</span></h2>
-            <p>Have a project or opportunity? I'd love to hear from you.</p>
-
-            <a href="mailto:your@email.com" class="btn contact-btn">
-                Send Me an Email ↗
+        <div class="hero-buttons">
+            <a href="#portfolio" class="btn btn-primary">
+                Explore My Work ↗
             </a>
 
-            <div class="social-links">
-                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                <a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer">Upwork</a>
-                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="#contact" class="btn btn-outline">
+                Get In Touch
+            </a>
+        </div>
+
+        <div class="hero-info">
+            <span>● Available for Freelance Projects</span>
+            <span>Social Media Manager | Video Editor</span>
+        </div>
+
+    </div>
+
+
+    <div class="hero-image">
+
+        <div class="image-background"></div>
+
+        <!-- CHANGE THIS TO YOUR PHOTO -->
+        <img src="images/profile.jpg"
+             alt="Xcyl Myrrh"
+             class="profile-image">
+
+        <div class="image-label">
+            <span>✳</span>
+            Creating with purpose.
+        </div>
+
+        <div class="floating-note">
+            <strong>3+</strong>
+            <span>Years of<br>Creative Experience</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MARQUEE -->
+<section class="marquee">
+    <div class="marquee-track">
+        <div class="marquee-content">
+            SOCIAL MEDIA MANAGEMENT ✳ VIDEO EDITING ✳ GRAPHIC DESIGN ✳ CONTENT STRATEGY ✳ DIGITAL CREATIVITY ✳
+            SOCIAL MEDIA MANAGEMENT ✳ VIDEO EDITING ✳ GRAPHIC DESIGN ✳ CONTENT STRATEGY ✳ DIGITAL CREATIVITY ✳
+        </div>
+    </div>
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="about section-padding" id="about">
+
+    <div class="container about-grid">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">01 / A LITTLE ABOUT ME</p>
+
+            <h2>
+                More than just<br>
+                <span>creating content.</span>
+            </h2>
+
+            <p class="about-note">
+                Creativity meets organization, strategy, and purpose.
+            </p>
+
+        </div>
+
+        <div class="about-content">
+
+            <p class="about-intro">
+                Hi! I'm Xcyl, a creative freelancer with a background in engineering and a passion for digital storytelling.
+            </p>
+
+            <p>
+                I work with businesses, entrepreneurs, and content creators to turn ideas into engaging digital experiences. From managing social media platforms to editing videos and designing graphics, I enjoy bringing creative concepts to life.
+            </p>
+
+            <p>
+                My engineering background also gives me a strong foundation in organization, problem-solving, attention to detail, and project management.
+            </p>
+
+            <a href="#contact" class="text-link">
+                Let's work together ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES SECTION -->
+<section class="services section-padding" id="services">
+
+    <div class="container">
+
+        <div class="section-top">
+            <div>
+                <p class="eyebrow">02 / WHAT I DO</p>
+                <h2>My <span>Services.</span></h2>
             </div>
-        </section>
-    </main>
 
-    <!-- FOOTER -->
-    <footer>
-        <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+            <p class="section-description">
+                Creative solutions designed to help your brand communicate, connect, and grow.
+            </p>
+        </div>
+
+
+        <div class="services-grid">
+
+            <div class="service-card">
+                <span class="service-number">01</span>
+                <div class="service-icon">✳</div>
+                <h3>Social Media Management</h3>
+                <p>
+                    Content planning, scheduling, captions, platform management, and maintaining a consistent online presence.
+                </p>
+                <span class="service-footer">STRATEGY & MANAGEMENT ↗</span>
+            </div>
+
+
+            <div class="service-card featured">
+                <span class="service-number">02</span>
+                <div class="service-icon">▶</div>
+                <h3>Video Editing</h3>
+                <p>
+                    Engaging short-form and long-form videos, podcast clips, subtitles, transitions, and platform-ready content.
+                </p>
+                <span class="service-footer">VIDEO & STORYTELLING ↗</span>
+            </div>
+
+
+            <div class="service-card">
+                <span class="service-number">03</span>
+                <div class="service-icon">✎</div>
+                <h3>Graphic Design</h3>
+                <p>
+                    Social media graphics, thumbnails, promotional materials, visual assets, and branded content.
+                </p>
+                <span class="service-footer">DESIGN & CREATIVITY ↗</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+<section class="skills section-padding">
+
+    <div class="container skills-grid">
+
+        <div>
+            <p class="eyebrow">03 / MY TOOLKIT</p>
+            <h2>Tools I use to<br><span>bring ideas to life.</span></h2>
+        </div>
+
+        <div class="tools-list">
+            <span>Canva Pro</span>
+            <span>CapCut Pro</span>
+            <span>Descript</span>
+            <span>Riverside</span>
+            <span>Metricool</span>
+            <span>Buffer</span>
+            <span>Meta Business Suite</span>
+            <span>YouTube Studio</span>
+            <span>Notion</span>
+            <span>Adobe Tools</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PORTFOLIO SECTION -->
+<section class="portfolio section-padding" id="portfolio">
+
+    <div class="container">
+
+        <div class="section-top">
+
+            <div>
+                <p class="eyebrow">04 / SELECTED WORK</p>
+                <h2>Things I've <span>created.</span></h2>
+            </div>
+
+            <p class="section-description">
+                A selection of creative projects, content, and digital work.
+            </p>
+
+        </div>
+
+
+        <div class="portfolio-grid">
+
+            <div class="portfolio-card">
+                <div class="portfolio-image">
+                    <img src="images/project1.jpg" alt="Social media management project">
+                    <a href="#contact" class="portfolio-overlay">View Project ↗</a>
+                </div>
+                <div class="portfolio-info">
+                    <div>
+                        <h3>Social Media Content</h3>
+                        <p>Content Creation & Management</p>
+                    </div>
+                    <span>01</span>
+                </div>
+            </div>
+
+
+            <div class="portfolio-card">
+                <div class="portfolio-image">
+                    <img src="images/project2.jpg" alt="Video editing project">
+                    <a href="#contact" class="portfolio-overlay">View Project ↗</a>
+                </div>
+                <div class="portfolio-info">
+                    <div>
+                        <h3>Video Editing</h3>
+                        <p>Short-Form & Long-Form Content</p>
+                    </div>
+                    <span>02</span>
+                </div>
+            </div>
+
+
+            <div class="portfolio-card">
+                <div class="portfolio-image project-placeholder">
+                    <span>YOUR NEXT<br>CREATIVE PROJECT</span>
+                </div>
+                <div class="portfolio-info">
+                    <div>
+                        <h3>Graphic Design</h3>
+                        <p>Visual Identity & Digital Assets</p>
+                    </div>
+                    <span>03</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section class="contact section-padding" id="contact">
+
+    <div class="container contact-inner">
+
+        <p class="eyebrow">05 / LET'S CONNECT</p>
+
+        <h2>
+            Have a project<br>
+            in <span>mind?</span>
+        </h2>
+
+        <p>
+            Let's turn your ideas into something meaningful. I'd love to hear about your next project.
+        </p>
+
+        <!-- REPLACE WITH YOUR EMAIL -->
+        <a href="mailto:your@email.com" class="btn btn-light">
+            Let's Work Together ↗
+        </a>
+
+        <div class="social-links">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+            <a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer">Upwork ↗</a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="container footer-inner">
+
+        <a href="#home" class="logo">xcyl<span>.</span></a>
+
+        <p>© <span id="year"></span> Xcyl Myrrh. All rights reserved.</p>
+
         <a href="#home">Back to top ↑</a>
-    </footer>
 
-    <script src="script.js"></script>
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
 </body>
 </html>
