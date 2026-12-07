@@ -1072,3 +1072,273 @@ footer > a:last-child:hover {
         font-size: 11px;
     }
 }
+
+
+
+
+
+
+/* ========================================
+   PORTFOLIO ANIMATIONS
+======================================== */
+
+/* GLOBAL SMOOTHNESS */
+html {
+    scroll-behavior: smooth;
+}
+
+/* HERO BACKGROUND DECORATION */
+.hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero::before,
+.hero::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.hero::before {
+    width: 350px;
+    height: 350px;
+    background: rgba(143, 191, 145, 0.16);
+    top: -120px;
+    right: 30%;
+    animation: floatBlob 12s ease-in-out infinite;
+}
+
+.hero::after {
+    width: 220px;
+    height: 220px;
+    background: rgba(201, 228, 197, 0.5);
+    bottom: -100px;
+    left: -60px;
+    animation: floatBlob 10s ease-in-out infinite reverse;
+}
+
+/* HERO TEXT ENTRANCE */
+.hero-eyebrow {
+    animation: slideUp 0.7s ease both;
+}
+
+.hero-name {
+    animation: slideUp 0.8s ease 0.15s both;
+}
+
+.hero-position {
+    animation: slideUp 0.8s ease 0.3s both;
+}
+
+.hero-description {
+    animation: slideUp 0.8s ease 0.45s both;
+}
+
+.hero-stats {
+    animation: slideUp 0.8s ease 0.6s both;
+}
+
+/* PROFILE PHOTO */
+.hero-image {
+    animation: fadeIn 1s ease 0.3s both;
+}
+
+.image-frame {
+    animation: floatPhoto 5s ease-in-out infinite;
+    transition: box-shadow 0.4s ease;
+}
+
+.image-frame:hover {
+    box-shadow: 0 25px 60px rgba(32, 61, 45, 0.2);
+}
+
+/* FLOATING ANIMATIONS */
+@keyframes floatPhoto {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes floatBlob {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+    50% {
+        transform: translate(25px, 30px) scale(1.08);
+    }
+}
+
+/* ENTRANCE ANIMATIONS */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* ========================================
+   SCROLL REVEAL
+======================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s cubic-bezier(.2, .7, .2, 1);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* STAGGERED CARDS */
+.reveal-item {
+    opacity: 0;
+    transform: translateY(25px);
+    transition:
+        opacity 0.65s ease,
+        transform 0.65s ease;
+}
+
+.reveal-item.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* CARD HOVER EFFECTS */
+.service-card,
+.client-card,
+.tool-category,
+.work-card {
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.service-card:hover,
+.client-card:hover,
+.tool-category:hover,
+.work-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(32, 61, 45, 0.12);
+}
+
+/* TOOL ICON ANIMATION */
+.tool-item img {
+    transition: transform 0.35s ease;
+}
+
+.tool-item:hover img {
+    transform: scale(1.18) rotate(-5deg);
+}
+
+/* WORK IMAGE ZOOM */
+.work-image img {
+    transition: transform 0.6s cubic-bezier(.2, .7, .2, 1);
+}
+
+.work-card:hover .work-image img {
+    transform: scale(1.08);
+}
+
+/* NAVIGATION UNDERLINE */
+.navbar nav a:not(.nav-contact) {
+    position: relative;
+}
+
+.navbar nav a:not(.nav-contact)::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--sage);
+    transition: width 0.3s ease;
+}
+
+.navbar nav a:not(.nav-contact):hover::after {
+    width: 100%;
+}
+
+/* BUTTON INTERACTIONS */
+.nav-contact,
+.btn-light,
+.hero-btn {
+    transition: all 0.3s ease;
+}
+
+.nav-contact:hover,
+.btn-light:hover,
+.hero-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(32, 61, 45, 0.15);
+}
+
+/* STAT NUMBER HOVER */
+.stat-item {
+    transition: transform 0.3s ease;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+}
+
+/* CONTACT SECTION */
+.contact-section h2 {
+    animation: slideUp 0.8s ease both;
+}
+
+.contact-section .btn-light {
+    transition: all 0.3s ease;
+}
+
+/* FOOTER */
+footer .logo {
+    transition: transform 0.3s ease;
+}
+
+footer .logo:hover {
+    transform: scale(1.05);
+}
+
+/* ACCESSIBILITY: REDUCE MOTION */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .reveal,
+    .reveal-item {
+        opacity: 1;
+        transform: none;
+    }
+}
