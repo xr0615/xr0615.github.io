@@ -338,66 +338,41 @@ img {
 }
 
 /* SERVICES */
-.service-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-}
+<div class="service-grid">
 
-.service-card {
-    background: white;
-    padding: 30px 25px;
-    border-radius: 15px;
-    border: 1px solid #e4ebdf;
-    transition: .3s;
-    position: relative;
-}
+    <div class="service-card">
+        <span class="service-number">01 / 04</span>
+        <div class="service-icon">📱</div>
+        <h3>Social Media Management</h3>
+        <p>Managing social media content, scheduling, and online presence.</p>
+        <span class="service-tag">Social Media</span>
+    </div>
 
-.service-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 15px 35px rgba(49,91,67,.09);
-}
+    <div class="service-card">
+        <span class="service-number">02 / 04</span>
+        <div class="service-icon">🎬</div>
+        <h3>Video Editing</h3>
+        <p>Creating engaging short-form and long-form video content.</p>
+        <span class="service-tag">Video Production</span>
+    </div>
 
-.service-number {
-    color: var(--sage);
-    font-size: 12px;
-    font-weight: 800;
-}
+    <div class="service-card">
+        <span class="service-number">03 / 04</span>
+        <div class="service-icon">🎨</div>
+        <h3>Graphic Design</h3>
+        <p>Designing creative visuals, thumbnails, and branded materials.</p>
+        <span class="service-tag">Visual Design</span>
+    </div>
 
-.service-icon {
-    font-size: 32px;
-    color: var(--dark-green);
-    margin: 22px 0;
-}
+    <div class="service-card">
+        <span class="service-number">04 / 04</span>
+        <div class="service-icon">✍️</div>
+        <h3>Content Creation</h3>
+        <p>Developing creative content, captions, and content strategies.</p>
+        <span class="service-tag">Content Strategy</span>
+    </div>
 
-.service-card h3 {
-    color: var(--dark-green);
-    font-size: 18px;
-    line-height: 1.4;
-    margin-bottom: 12px;
-}
-
-.service-card p {
-    font-size: 13px;
-    color: var(--muted);
-    margin-bottom: 22px;
-}
-
-.service-tag {
-    font-size: 10px;
-    background: var(--light-green);
-    color: var(--dark-green);
-    padding: 7px 11px;
-    border-radius: 20px;
-    font-weight: 700;
-}
-
-.service-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 18px;
-    align-items: stretch;
-}
+</div>
 
 /* CLIENTS */
 .clients {
