@@ -124,251 +124,178 @@ button {
    HERO SECTION
 ======================================== */
 
+
+/* HERO SECTION */
 .hero {
-    width: 100%;
-    max-width: 1450px;
-    min-height: 700px;
-    margin: auto;
-    padding: 75px 7% 80px;
-
+    min-height: 90vh;
     display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+    grid-template-columns: 1.2fr 0.8fr;
     align-items: center;
-    gap: clamp(35px, 5vw, 75px);
+    gap: 60px;
+    padding: 100px 8%;
+    background: #EAF4E8;
 }
 
-/* LEFT CONTENT */
-
+/* HERO CONTENT */
 .hero-content {
-    min-width: 0;
-    width: 100%;
     max-width: 680px;
 }
 
-/* INTRO LABEL */
-
-.hero-intro-label {
+/* POSITION */
+.hero-position {
     display: block;
-    font-size: 14px;
+    color: #315B43;
+    font-size: clamp(13px, 1.2vw, 17px);
     font-weight: 800;
-    letter-spacing: 4px;
-    color: var(--dark-green);
-    margin-bottom: 10px;
-}
-
-/* NAME HIGHLIGHT */
-
-.hero-name {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(55px, 6.2vw, 88px);
-    font-weight: 800;
-    line-height: 1.08;
-    letter-spacing: -3px;
-    color: var(--deep-green);
-    margin-bottom: 20px;
-}
-
-.hero-name span {
-    color: var(--sage);
-}
-
-/* PROFESSIONAL TITLES */
-
-.hero-positions {
-    max-width: 680px;
-    font-family: 'DM Sans', sans-serif;
-    font-size: clamp(17px, 1.65vw, 23px);
-    font-weight: 800;
-    line-height: 1.75;
-    letter-spacing: 0.3px;
-    color: var(--dark-green);
-    margin-bottom: 23px;
-}
-
-.hero-positions span {
-    color: var(--sage);
-    padding: 0 3px;
-}
-
-/* INTRODUCTION */
-
-.hero-description {
-    max-width: 540px;
-    font-size: 16px;
+    letter-spacing: 1.5px;
     line-height: 1.9;
-    color: var(--muted);
-    margin-bottom: 27px;
+    margin-bottom: 22px;
+}
+
+/* NAME */
+.hero h1 {
+    font-size: clamp(42px, 5.5vw, 76px);
+    font-weight: 800;
+    line-height: 1.1;
+    color: #203D2D;
+    margin-bottom: 22px;
+}
+
+.highlight-name {
+    color: #6B9F71;
+}
+
+/* DESCRIPTION */
+.hero-description {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #526456;
+    max-width: 550px;
+    margin-bottom: 25px;
 }
 
 /* TAGLINE */
-
 .hero-tagline {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(32px, 3.5vw, 46px);
-    font-weight: 700;
+    font-size: clamp(30px, 3.5vw, 46px);
     line-height: 1.2;
-    color: var(--deep-green);
-    margin-bottom: 27px;
+    color: #203D2D;
+    margin-bottom: 35px;
 }
 
 .hero-tagline span {
     display: block;
-    color: var(--sage);
-}
-
-/* BUTTONS */
-
-.hero-buttons {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    flex-wrap: wrap;
-    margin-bottom: 26px;
-}
-
-.btn-primary,
-.btn-secondary {
-    min-height: 48px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 13px 24px;
-    border-radius: 30px;
-    font-size: 13px;
-    font-weight: 700;
-    transition: 0.3s ease;
-}
-
-.btn-primary {
-    background: var(--dark-green);
-    color: white;
-}
-
-.btn-primary:hover {
-    background: var(--deep-green);
-    transform: translateY(-3px);
-}
-
-.btn-secondary {
-    color: var(--dark-green);
-    border: 1px solid var(--sage);
-    background: transparent;
-}
-
-.btn-secondary:hover {
-    background: var(--light-green);
-    transform: translateY(-3px);
-}
-
-/* AVAILABILITY */
-
-.hero-note {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--dark-green);
-    margin-bottom: 30px;
-}
-
-.availability-dot {
-    width: 9px;
-    height: 9px;
-    flex-shrink: 0;
-    border-radius: 50%;
-    background: #70B77E;
-    box-shadow: 0 0 0 4px var(--light-green);
+    color: #6B9F71;
+    font-style: italic;
 }
 
 /* STATISTICS */
-
 .hero-stats {
     display: flex;
-    align-items: flex-start;
     flex-wrap: wrap;
     gap: 35px;
-    border-top: 1px solid var(--border);
-    padding-top: 23px;
+    margin-top: 35px;
 }
 
 .stat-item {
     display: flex;
     flex-direction: column;
-    gap: 3px;
+    gap: 5px;
 }
 
 .stat-item strong {
-    font-size: 30px;
+    font-size: 32px;
+    color: #315B43;
     font-weight: 800;
-    line-height: 1.2;
-    color: var(--dark-green);
 }
 
 .stat-item span {
-    font-size: 12px;
-    color: var(--muted);
+    font-size: 13px;
+    color: #667568;
 }
 
-/* RIGHT IMAGE */
-
+/* PROFILE IMAGE */
 .hero-image {
     width: 100%;
-    max-width: 450px;
-    min-width: 0;
-    justify-self: end;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    max-width: 420px;
+    justify-self: center;
+    text-align: center;
 }
 
-/* IMAGE FRAME */
-
 .image-frame {
-    position: relative;
     width: 100%;
-    height: 550px;
+    aspect-ratio: 4 / 5;
     overflow: hidden;
-
-    background: var(--soft-green);
-    border: 9px solid white;
-
-    border-radius: 220px 220px 20px 20px;
-
-    box-shadow: 0 20px 50px rgba(32, 61, 45, 0.13);
+    border-radius: 200px 200px 25px 25px;
+    border: 8px solid white;
+    box-shadow: 0 15px 40px rgba(32, 61, 45, 0.12);
 }
 
 .image-frame img {
     width: 100%;
     height: 100%;
+    display: block;
     object-fit: cover;
     object-position: center 30%;
 }
 
-/* IMAGE CAPTION */
-
 .image-caption {
-    width: 100%;
+    margin-top: 20px;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 5px;
-    margin-top: 19px;
+    gap: 6px;
 }
 
 .image-caption span {
-    font-size: 10px;
+    font-size: 11px;
+    letter-spacing: 2px;
     font-weight: 800;
-    letter-spacing: 3px;
-    color: var(--sage);
+    color: #6B9F71;
 }
 
 .image-caption strong {
-    font-size: 14px;
-    color: var(--deep-green);
+    font-size: 15px;
+    color: #315B43;
 }
 
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 80px 6% 50px;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .hero-content {
+        margin: auto;
+    }
+
+    .hero-position {
+        font-size: 12px;
+        line-height: 2;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 15px;
+    }
+
+    .hero-stats {
+        justify-content: center;
+        gap: 22px;
+    }
+
+    .stat-item strong {
+        font-size: 26px;
+    }
+
+    .hero-image {
+        max-width: 320px;
+    }
+}
 
 /* ========================================
    GENERAL SECTION SETTINGS
