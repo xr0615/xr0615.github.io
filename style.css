@@ -636,3 +636,6 @@ footer > a:last-child {
         flex-wrap: wrap;
     }
 }
+body {
+    background-color: lightgreen !important;
+}
