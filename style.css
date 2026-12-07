@@ -261,7 +261,6 @@ button {
 }
 
 /* MARQUEE */
-
 .marquee {
     padding: 20px 0;
     overflow: hidden;
@@ -275,36 +274,17 @@ button {
 
 .marquee div {
     display: inline-block;
-    animation: moveText 20s linear infinite;
+    animation: moveText 60s linear infinite;
 }
 
 @keyframes moveText {
-    from { transform: translateX(0); }
-    to { transform: translateX(-30%); }
-}
+    0% {
+        transform: translateX(100vw);
+    }
 
-/* GENERAL SECTIONS */
-
-.section {
-    padding: 110px 10%;
-}
-
-.section-heading {
-    margin-bottom: 55px;
-}
-
-.section-heading h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(34px, 5vw, 55px);
-    line-height: 1.25;
-    margin-top: 15px;
-}
-
-.section-heading > p {
-    color: var(--muted);
-    margin-top: 15px;
-    max-width: 600px;
-    font-size: 14px;
+    100% {
+        transform: translateX(-100%);
+    }
 }
 
 /* ABOUT */
