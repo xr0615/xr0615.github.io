@@ -275,7 +275,7 @@ button {
 
 .marquee div {
     display: inline-block;
-    animation: moveText 400s linear infinite;
+    animation: moveText 20s linear infinite;
 }
 
 @keyframes moveText {
