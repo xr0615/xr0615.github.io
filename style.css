@@ -274,15 +274,15 @@ button {
 
 .marquee div {
     display: inline-block;
-    animation: moveText 60s linear infinite;
+    animation: moveText 120s linear infinite !important;
 }
 
 @keyframes moveText {
-    0% {
+    from {
         transform: translateX(100vw);
     }
 
-    100% {
+    to {
         transform: translateX(-100%);
     }
 }
