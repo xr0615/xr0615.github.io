@@ -446,11 +446,11 @@ img {
     margin: 0;
     font-size: 16px;
     font-weight: 700;
-    color: #263d2b;
+    color: #06402b;
 }
 
 .client-info span {
-    font-size: 13px;
+    font-size: 9px;
     line-height: 1.5;
     color: #687568;
 }
