@@ -1,90 +1,78 @@
-// =========================
+
+// ==========================
 // MOBILE NAVIGATION
-// =========================
+// ==========================
 
-const menuButton = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".nav-links");
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
 
-if (menuButton && nav) {
+menuToggle.addEventListener("click", () => {
 
-  menuButton.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
 
-    const isOpen = nav.classList.toggle("is-open");
+    const isOpen = navLinks.classList.contains("active");
 
-    menuButton.setAttribute(
-      "aria-expanded",
-      String(isOpen)
-    );
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+    menuToggle.setAttribute("aria-expanded", isOpen);
 
-    menuButton.setAttribute(
-      "aria-label",
-      isOpen ? "Close navigation" : "Open navigation"
-    );
+});
 
-  });
 
-  // Close menu after clicking a navigation link
+// CLOSE MENU AFTER CLICKING A LINK
 
-  nav.querySelectorAll("a").forEach((link) => {
+document.querySelectorAll(".nav-links a").forEach(link => {
 
     link.addEventListener("click", () => {
 
-      nav.classList.remove("is-open");
+        navLinks.classList.remove("active");
 
-      menuButton.setAttribute("aria-expanded", "false");
-
-      menuButton.setAttribute(
-        "aria-label",
-        "Open navigation"
-      );
+        menuToggle.textContent = "☰";
+        menuToggle.setAttribute("aria-expanded", "false");
 
     });
 
-  });
-
-}
+});
 
 
-// =========================
+// ==========================
+// AUTOMATIC COPYRIGHT YEAR
+// ==========================
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+// ==========================
 // SCROLL REVEAL ANIMATION
-// =========================
+// ==========================
 
-const revealItems = document.querySelectorAll(
-  ".section-kicker, .section-heading, .service-card, .client-group, .work-feature, .project-card, .toolkit-image"
+const revealElements = document.querySelectorAll(
+    ".about-grid, .service-card, .skills-grid, .portfolio-card, .contact-inner"
 );
 
-if ("IntersectionObserver" in window) {
+revealElements.forEach(element => {
+    element.classList.add("reveal");
+});
 
-  const observer = new IntersectionObserver(
+const observer = new IntersectionObserver((entries) => {
 
-    (entries, currentObserver) => {
-
-      entries.forEach((entry) => {
+    entries.forEach(entry => {
 
         if (entry.isIntersecting) {
 
-          entry.target.classList.add("is-visible");
+            entry.target.classList.add("active");
 
-          currentObserver.unobserve(entry.target);
+            observer.unobserve(entry.target);
 
         }
 
-      });
+    });
 
-    },
+}, {
+    threshold: 0.12
+});
 
-    {
-      threshold: 0.12
-    }
 
-  );
-
-  revealItems.forEach((item) => {
-
-    item.classList.add("reveal");
-
-    observer.observe(item);
-
-  });
-
-}
+revealElements.forEach(element => {
+    observer.observe(element);
+});
