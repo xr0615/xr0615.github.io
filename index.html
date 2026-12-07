@@ -4,12 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Xcyl Myrrh - Social Media Manager and Video Editor Portfolio">
+
+    <meta name="description" content="Xcyl Myrrh - Social Media Manager, Video Editor, Graphic Designer, and Civil Engineer.">
+
     <title>Xcyl Myrrh | Creative Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -18,7 +23,9 @@
 <header class="navbar">
     <a href="#home" class="logo">XM<span>.</span></a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false">
         ☰
     </button>
 
@@ -31,22 +38,30 @@
     </nav>
 </header>
 
+
 <!-- HERO -->
 <section class="hero" id="home">
 
     <!-- LEFT CONTENT -->
     <div class="hero-content">
 
-        <span class="eyebrow">
-            SOCIAL MEDIA MANAGER
-            <span>•</span> VIDEO EDITOR
-            <span>•</span> GRAPHIC DESIGNER
-            <span>•</span> CIVIL ENGINEER
+        <span class="hero-intro-label">
+            HELLO, I'M
         </span>
 
-        <h1>
-            Hi, I'm <span class="highlight-name">Xcyl Myrrh.</span>
+        <h1 class="hero-name">
+            Xcyl Myrrh<span>.</span>
         </h1>
+
+        <h2 class="hero-positions">
+            SOCIAL MEDIA MANAGER
+            <span>•</span>
+            VIDEO EDITOR
+            <span>•</span>
+            GRAPHIC DESIGNER
+            <span>•</span>
+            CIVIL ENGINEER
+        </h2>
 
         <p class="hero-description">
             I help brands and businesses grow online through
@@ -64,6 +79,7 @@
             <a href="#services" class="btn-primary">
                 Explore My Services
             </a>
+
             <a href="#contact" class="btn-secondary">
                 Let's Talk ↗
             </a>
@@ -97,12 +113,15 @@
 
     </div>
 
+
     <!-- RIGHT IMAGE -->
     <div class="hero-image">
 
         <div class="image-frame">
-            <img src="images/profile.jpg"
-                 alt="Xcyl Myrrh - Profile Picture">
+            <img
+                src="images/profile.jpg"
+                alt="Xcyl Myrrh - Profile Picture"
+                fetchpriority="high">
         </div>
 
         <div class="image-caption">
@@ -115,9 +134,9 @@
 </section>
 
 
-
 <!-- SERVICES -->
 <section class="section services" id="services">
+
     <div class="section-heading">
         <span class="eyebrow">WHAT I DO</span>
         <h2>SERVICES<span>.</span></h2>
@@ -130,7 +149,6 @@
             <span class="service-number">01 ▶</span>
             <h3>Video Editing</h3>
             <p>Engaging short-form and long-form videos designed to capture attention and keep audiences watching.</p>
-             <p> </p>
             <span class="service-tag">Short & Long Form</span>
         </div>
 
@@ -138,7 +156,6 @@
             <span class="service-number">02 ✎</span>
             <h3>Content Creation</h3>
             <p>Creative graphics, captions, content calendars, and visual storytelling that reflect your brand.</p>
-             <p> </p>
             <span class="service-tag">Creative Content</span>
         </div>
 
@@ -146,12 +163,10 @@
             <span class="service-number">03 ◉</span>
             <h3>Podcast Management</h3>
             <p>Podcast editing, repurposing, clip creation, and content distribution across digital platforms.</p>
-            <p> </p>
-             <p> </p>
             <span class="service-tag">Podcast Production</span>
         </div>
 
-         <div class="service-card">
+        <div class="service-card">
             <span class="service-number">04 ✳</span>
             <h3>Social Media Management</h3>
             <p>Content planning, scheduling, publishing, and account management to build a consistent online presence.</p>
@@ -161,10 +176,10 @@
     </div>
 </section>
 
-<!-- CLIENTS -->
 
 <!-- CLIENTS -->
 <section class="section clients" id="clients">
+
     <div class="section-heading">
         <span class="eyebrow">TRUSTED COLLABORATIONS</span>
         <h2>CLIENTS I'VE WORKED WITH<span>.</span></h2>
@@ -226,8 +241,6 @@
 
 
 <!-- TOOLS -->
-
-<!-- TOOLS -->
 <section class="section tools" id="tools">
 
     <div class="section-heading">
@@ -275,6 +288,7 @@
             </div>
         </div>
 
+
         <!-- GRAPHIC DESIGN -->
         <div class="tool-category">
             <h3>🎨 Graphic Design & Creative Tools</h3>
@@ -296,6 +310,7 @@
                 </div>
             </div>
         </div>
+
 
         <!-- SOCIAL MEDIA MANAGEMENT -->
         <div class="tool-category">
@@ -323,6 +338,7 @@
                 </div>
             </div>
         </div>
+
 
         <!-- MANAGEMENT & ORGANIZATION -->
         <div class="tool-category">
@@ -361,6 +377,7 @@
             </div>
         </div>
 
+
         <!-- CIVIL ENGINEERING -->
         <div class="tool-category">
             <h3>🏗️ Civil Engineering & Technical Tools</h3>
@@ -389,6 +406,7 @@
 
 <!-- WORK -->
 <section class="section work" id="work">
+
     <div class="section-heading">
         <span class="eyebrow">SELECTED PROJECTS</span>
         <h2>WORK<span>.</span></h2>
@@ -432,14 +450,26 @@
 
     </div>
 
-    <p class="work-note">Replace the sample images with screenshots, thumbnails, and actual projects from your portfolio.</p>
+    <p class="work-note">
+        Replace the sample images with screenshots, thumbnails, and actual projects from your portfolio.
+    </p>
 </section>
+
 
 <!-- CONTACT -->
 <section class="contact-section" id="contact">
+
     <span class="eyebrow">HAVE A PROJECT IN MIND?</span>
-    <h2>LET'S CREATE<br>SOMETHING <span>GREAT.</span></h2>
-    <p>Looking for someone to help with your content and social media? I'd love to hear from you.</p>
+
+    <h2>
+        LET'S CREATE<br>
+        SOMETHING <span>GREAT.</span>
+    </h2>
+
+    <p>
+        Looking for someone to help with your content and social media?
+        I'd love to hear from you.
+    </p>
 
     <a href="mailto:YOUR-EMAIL@example.com" class="btn-light">
         Let's Work Together ↗
@@ -447,19 +477,28 @@
 
     <div class="contact-links">
         <a href="https://www.upwork.com/freelancers/~0190e377469a0d4da0?mp_source=share" target="_blank" rel="noopener noreferrer">Upwork ↗</a>
+
         <a href="https://www.linkedin.com/in/xcyl-myrrh-precioso-965291268/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+
         <a href="https://www.instagram.com/xcylmyrrhprecioso/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
     </div>
+
 </section>
+
 
 <!-- FOOTER -->
 <footer>
+
     <a href="#home" class="logo">XM<span>.</span></a>
+
     <p>© <span id="year"></span> Xcyl Myrrh. All rights reserved.</p>
+
     <a href="#home">Back to top ↑</a>
+
 </footer>
 
+
 <script src="script.js"></script>
+
 </body>
 </html>
-<link rel="stylesheet" href="./style.css">
