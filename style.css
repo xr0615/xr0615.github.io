@@ -415,6 +415,62 @@ img {
 }
 
 
+
+.client-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 24px;
+    background: #f5f8f2;
+    border: 1px solid #e1eadb;
+    border-radius: 14px;
+    min-height: 120px;
+    transition: transform 0.3s ease;
+}
+
+.client-card img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    flex-shrink: 0;
+    border-radius: 8px;
+}
+
+.client-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.client-name {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #263d2b;
+}
+
+.client-info span {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #687568;
+}
+
+.client-card:hover {
+    transform: translateY(-5px);
+}
+
+@media (max-width: 600px) {
+    .client-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .client-card img {
+        width: 65px;
+        height: 65px;
+    }
+}
+
+
 /* TOOLS */
 .tools-grid {
     display: grid;
