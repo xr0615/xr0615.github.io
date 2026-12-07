@@ -121,7 +121,7 @@ img {
     font-size: clamp(30px, 6vw, 75px);
     line-height: 1.12;
     color: var(--deep-green);
-    margin-bottom: 30px;
+    margin-bottom: 20px;
 }
 
 .hero h1 span {
@@ -133,7 +133,7 @@ img {
     max-width: 500px;
     color: #031207;
     font-size: 16px;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
 }
 
 .hero-buttons {
