@@ -108,7 +108,7 @@ img {
 }
 
 .eyebrow {
-    font-size: 11px;
+    font-size: 20px;
     letter-spacing: 3px;
     font-weight: 800;
     color: var(--dark-green);
@@ -118,10 +118,10 @@ img {
 
 .hero h1 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(45px, 6vw, 75px);
+    font-size: clamp(30px, 6vw, 75px);
     line-height: 1.12;
     color: var(--deep-green);
-    margin-bottom: 25px;
+    margin-bottom: 30px;
 }
 
 .hero h1 span {
@@ -131,7 +131,7 @@ img {
 
 .hero-content > p {
     max-width: 500px;
-    color: #657669;
+    color: #031207;
     font-size: 16px;
     margin-bottom: 30px;
 }
