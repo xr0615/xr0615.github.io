@@ -276,7 +276,7 @@ button {
 .marquee-track {
     display: flex;
     width: max-content;
-    animation: moveText 60s linear infinite;
+    animation: moveText 1000000s linear infinite;
 }
 
 .marquee-track span {
