@@ -225,6 +225,50 @@ img {
     color: var(--dark-green);
 }
 
+/* HERO TEXT SPACING */
+.hero-content h1 {
+    line-height: 1.25;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    line-height: 1.9;
+    margin-top: 0;
+    margin-bottom: 35px;
+    max-width: 550px;
+}
+
+/* HIGHLIGHT NAME */
+.highlight-name {
+    color: #6B9F70;
+    font-weight: 800;
+    background: #E5F2E5;
+    padding: 2px 8px;
+    border-radius: 6px;
+}
+
+/* HERO EYEBROW SPACING */
+.hero-content .eyebrow {
+    display: inline-block;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+/* BUTTON SPACING */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+/* AVAILABILITY NOTE */
+.hero-note {
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+
 /* GENERAL SECTIONS */
 .section {
     padding: 100px 10%;
