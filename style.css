@@ -304,6 +304,13 @@ img {
     font-weight: 700;
 }
 
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    align-items: stretch;
+}
+
 /* CLIENTS */
 .clients {
     background: var(--light-green);
