@@ -262,12 +262,11 @@ button {
 
 /* MARQUEE */
 
-.marquee {
-    background: red !important;
-}
-
 .marquee div {
-    animation: none !important;
+    animation-name: moveText !important;
+    animation-duration: 120s !important;
+    animation-timing-function: linear !important;
+    animation-iteration-count: infinite !important;
 }
    
 /* ABOUT */
