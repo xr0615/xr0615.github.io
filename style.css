@@ -663,6 +663,137 @@ img {
     transform: translateY(-2px) scale(0.97);
 }
 
+
+/* TOOLS SECTION */
+.tools {
+    background: var(--cream);
+    padding: 90px 8%;
+}
+
+.tools-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+/* TOOL CATEGORY */
+.tool-category {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #e4ebdf;
+    transition: .3s ease;
+}
+
+.tool-category:hover {
+    box-shadow: 0 12px 30px rgba(49,91,67,.07);
+}
+
+.tool-category h3 {
+    color: var(--dark-green);
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e4ebdf;
+}
+
+/* TOOLS GRID */
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+/* INDIVIDUAL TOOL */
+.tool-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 20px 12px;
+    background: var(--cream);
+    border: 1px solid #edf1e9;
+    border-radius: 12px;
+    text-align: center;
+    min-height: 115px;
+    transition: all .3s ease;
+    cursor: default;
+}
+
+/* LOGO */
+.tool-item img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    transition: .3s ease;
+}
+
+/* TOOL NAME */
+.tool-item span {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--dark-green);
+    line-height: 1.4;
+}
+
+/* HOVER EFFECT */
+.tool-item:hover {
+    background: var(--light-green);
+    border-color: var(--sage);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(49,91,67,.08);
+}
+
+.tool-item:hover img {
+    transform: scale(1.15);
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .tools-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 550px) {
+    .tools {
+        padding: 65px 6%;
+    }
+
+    .tool-category {
+        padding: 22px 16px;
+    }
+
+    .tool-category h3 {
+        font-size: 15px;
+    }
+
+    .tools-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .tool-item {
+        min-height: 105px;
+        padding: 15px 8px;
+    }
+
+    .tool-item img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .tool-item span {
+        font-size: 11px;
+    }
+}
+
+
 /* WORK */
 .work {
     background: var(--light-green);
