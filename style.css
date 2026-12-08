@@ -482,52 +482,22 @@ button {
    TOOLS SECTION
 ======================================== */
 
-.tools {
-    background: var(--cream);
-    padding: 100px 8%;
-}
-
-/* SECTION HEADING */
-
-.tools .section-heading {
-    text-align: center;
-    margin-bottom: 55px;
-}
-
-.tools .section-heading h2 {
-    font-size: clamp(36px, 5vw, 55px);
-    font-weight: 800;
-    color: var(--deep-green);
-    margin: 10px 0;
-    letter-spacing: -1.5px;
-}
-
-.tools .section-heading h2 span {
-    color: var(--sage);
-}
-
-.tools .section-heading p {
-    color: #718073;
-    font-size: 15px;
-    margin-top: 10px;
-}
 
 /* ========================================
-   UNIFIED TOOLS GRID
+   TOOLS GRID - 6 COLUMNS
 ======================================== */
 
 .tools-container {
+    width: 100%;
     max-width: 1100px;
     margin: 0 auto;
 
     display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-columns: repeat(6, 1fr);
     gap: 16px;
 }
 
-/* ========================================
-   TOOL CARDS
-======================================== */
+/* TOOL CARDS */
 
 .tool-item {
     min-width: 0;
@@ -546,26 +516,10 @@ button {
     border-radius: 16px;
 
     text-align: center;
-
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease,
-        border-color 0.3s ease,
-        background 0.3s ease;
+    transition: all 0.3s ease;
 }
 
-/* HOVER EFFECT */
-
-.tool-item:hover {
-    transform: translateY(-6px);
-    background: var(--light-green);
-    border-color: var(--sage);
-    box-shadow: 0 12px 28px rgba(32, 61, 45, 0.10);
-}
-
-/* ========================================
-   LOGO CONTAINER
-======================================== */
+/* LOGO */
 
 .tool-logo {
     width: 58px;
@@ -577,136 +531,48 @@ button {
 
     background: #F8FAF7;
     border-radius: 15px;
-
-    transition:
-        background 0.3s ease,
-        transform 0.3s ease;
 }
-
-.tool-item:hover .tool-logo {
-    background: var(--white);
-    transform: scale(1.06);
-}
-
-/* BRAND LOGOS */
 
 .tool-logo img {
-    display: block;
     width: 34px;
     height: 34px;
-
     object-fit: contain;
-
-    transition: transform 0.3s ease;
 }
 
-.tool-item:hover .tool-logo img {
-    transform: scale(1.1);
-}
-
-/* ========================================
-   TOOL NAME
-======================================== */
+/* TOOL NAME */
 
 .tool-item span {
     color: var(--dark-green);
     font-size: 12px;
     font-weight: 650;
     line-height: 1.4;
-
-    overflow-wrap: anywhere;
 }
 
-/* ========================================
-   TABLET
-======================================== */
+/* HOVER */
+
+.tool-item:hover {
+    transform: translateY(-6px);
+    background: var(--light-green);
+    border-color: var(--sage);
+    box-shadow: 0 12px 28px rgba(32, 61, 45, 0.10);
+}
+
+/* TABLET */
 
 @media (max-width: 900px) {
-
-    .tools {
-        padding: 80px 6%;
-    }
-
     .tools-container {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 14px;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 10px;
     }
-
-    .tool-item {
-        min-height: 130px;
-    }
-
 }
 
-/* ========================================
-   MOBILE
-======================================== */
+/* MOBILE */
 
 @media (max-width: 600px) {
-
-    .tools {
-        padding: 65px 5%;
-    }
-
-    .tools .section-heading {
-        margin-bottom: 35px;
-    }
-
     .tools-container {
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 10px;
     }
-
-    .tool-item {
-        min-height: 115px;
-        padding: 12px 5px;
-        gap: 11px;
-        border-radius: 13px;
-    }
-
-    .tool-logo {
-        width: 48px;
-        height: 48px;
-        border-radius: 12px;
-    }
-
-    .tool-logo img {
-        width: 29px;
-        height: 29px;
-    }
-
-    .tool-item span {
-        font-size: 11px;
-    }
-
-}
-
-/* SMALL MOBILE */
-
-@media (max-width: 360px) {
-
-    .tools-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-}
-
-/* REDUCED MOTION */
-
-@media (prefers-reduced-motion: reduce) {
-
-    .tool-item,
-    .tool-logo,
-    .tool-logo img {
-        transition: none;
-    }
-
-    .tool-item:hover,
-    .tool-item:hover .tool-logo,
-    .tool-item:hover .tool-logo img {
-        transform: none;
-    }
-
 }
 
 
