@@ -504,22 +504,280 @@ button {
     }
 }
 
+
+/* ========================================
+   CLIENTS SECTION
+======================================== */
+
 .clients {
-    padding: 100px 8%;
     background: var(--light-green);
+    padding: 100px 8%;
 }
+
+/* SECTION HEADING */
+
+.clients .section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.clients .eyebrow {
+    display: inline-block;
+    color: var(--sage);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.clients .section-heading h2 {
+    font-size: clamp(32px, 4vw, 46px);
+    color: var(--deep-green);
+    font-weight: 850;
+    margin-bottom: 14px;
+}
+
+.clients .section-heading h2 span {
+    color: var(--sage);
+}
+
+.clients .section-heading p {
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* CLIENT GRID */
 
 .client-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
+/* CLIENT CARD */
+
 .client-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    min-width: 0;
+    min-height: 310px;
+
+    padding: 30px 28px;
+
+    background: var(--white);
+    border: 1px solid rgba(49, 91, 67, 0.10);
+    border-radius: 20px;
+
+    box-shadow: 0 8px 25px rgba(32, 61, 45, 0.04);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+/* TOP ACCENT */
+
+.client-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 0;
+    height: 4px;
+
+    background: var(--sage);
+
+    transition: width 0.35s ease;
+}
+
+.client-card:hover::before {
+    width: 100%;
+}
+
+/* CARD HOVER */
+
+.client-card:hover {
+    transform: translateY(-8px);
+
+    border-color: var(--sage);
+
+    box-shadow: 0 18px 40px rgba(32, 61, 45, 0.12);
+}
+
+/* CLIENT NUMBER */
+
+.client-number {
+    display: block;
+
+    color: var(--sage);
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 22px;
+}
+
+/* CLIENT LOGO CONTAINER */
+
+.client-logo {
+    width: 100%;
+    height: 105px;
+
     display: flex;
     align-items: center;
-    gap: 20px;
+    justify-content: flex-start;
+
+    margin-bottom: 22px;
+    padding: 12px 0;
 }
+
+/* CLIENT LOGO IMAGE */
+
+.client-logo img {
+    display: block;
+
+    width: 145px;
+    height: 85px;
+
+    max-width: 100%;
+
+    object-fit: contain;
+    object-position: left center;
+
+    transition: transform 0.35s ease;
+}
+
+.client-card:hover .client-logo img {
+    transform: scale(1.06);
+}
+
+/* CLIENT INFORMATION */
+
+.client-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    width: 100%;
+    flex: 1;
+}
+
+.client-info h3 {
+    color: var(--deep-green);
+
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    margin-bottom: 10px;
+}
+
+.client-info p {
+    color: var(--text);
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin-bottom: 22px;
+}
+
+/* CLIENT TAG */
+
+.client-tag {
+    display: inline-block;
+    align-self: flex-start;
+
+    margin-top: auto;
+    padding: 7px 13px;
+
+    background: var(--light-green);
+    color: var(--dark-green);
+
+    border-radius: 50px;
+
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 0.4px;
+}
+
+/* ========================================
+   CLIENTS RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 900px) {
+
+    .clients {
+        padding: 80px 6%;
+    }
+
+    .client-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .client-card {
+        min-height: 300px;
+        padding: 27px 24px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .clients {
+        padding: 65px 6%;
+    }
+
+    .client-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .client-card {
+        min-height: 270px;
+        padding: 25px 24px;
+    }
+
+    .client-logo {
+        height: 90px;
+        margin-bottom: 18px;
+    }
+
+    .client-logo img {
+        height: 75px;
+        width: 135px;
+    }
+
+    .client-info h3 {
+        font-size: 18px;
+    }
+
+    .clients .section-heading {
+        margin-bottom: 35px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .client-card,
+    .client-card::before,
+    .client-logo img {
+        transition: none;
+    }
+}
+
 
 /* ========================================
    TOOLS SECTION
