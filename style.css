@@ -246,7 +246,7 @@ button {
 
 .stat-item strong:hover {
     transform: translateY(-4px);
-    background: var(--soft-green);
+    background: var(--light-green);
     box-shadow: 0 10px 22px rgba(32, 61, 45, 0.14);
 }
 
@@ -265,7 +265,7 @@ button {
 
 .stat-item span {
     display: block;
-    color: var(--dark-green);
+    color: var(--light-green);
     font-size: 13px;
 }
 
