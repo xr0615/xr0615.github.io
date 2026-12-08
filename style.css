@@ -5,6 +5,7 @@
 
 :root {
     --light-green: #EAF4E8;
+   --sweet-green: #c8f5c1;
     --soft-green: #C9E4C5;
     --sage: #8FBF91;
     --dark-green: #315B43;
@@ -215,7 +216,7 @@ button {
     min-height: 85px;
     padding: 12px 24px;
 
-    background: var(--light-green) !important;
+    background: var( --sweet-green) !important;
     color: var(--dark-green);
 
     border-radius: 20px;
@@ -230,7 +231,7 @@ button {
 
 .stat-item strong:hover {
     transform: translateY(-4px);
-    background: var(--light-green) !important;
+    background: var( --sweet-green) !important;
     box-shadow: 0 10px 22px rgba(32, 61, 45, 0.14);
 }
 
