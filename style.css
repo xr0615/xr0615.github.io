@@ -199,42 +199,83 @@ button {
     margin-bottom: 35px;
 }
 
-/* STATISTICS */
+/* HERO STATS */
 .hero-stats {
     display: flex;
-    flex-wrap: wrap;
-    gap: 40px;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: clamp(12px, 2.5vw, 35px);
     margin-top: 35px;
+    width: 100%;
 }
 
+/* STAT ITEMS */
+.stat-item {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+/* NUMBER SHAPES */
 .stat-item strong {
-    display: inline-flex;
+    display: flex;
     align-items: center;
     justify-content: center;
 
-    min-width: 100px;
-    min-height: 85px;
-    padding: 12px 24px;
+    width: 100%;
+    max-width: 110px;
+    height: 80px;
+    margin: 0 auto 12px;
+    padding: 10px;
 
-    background: var( --sweet-green) !important;
+    background: var(--sweet-green) !important;
     color: var(--dark-green);
 
     border-radius: 20px;
-    font-size: 36px;
+
+    font-size: clamp(25px, 3vw, 34px);
     font-weight: 800;
     line-height: 1;
-    margin-bottom: 14px;
 
     box-shadow: 0 6px 16px rgba(32, 61, 45, 0.10);
     transition: all 0.3s ease;
 }
 
+/* HOVER */
 .stat-item strong:hover {
     transform: translateY(-4px);
-    background: var( ---sage) !important;
+    background: var(--sage) !important;
     box-shadow: 0 10px 22px rgba(32, 61, 45, 0.14);
 }
 
+/* STAT LABELS */
+.stat-item span {
+    display: block;
+    font-size: clamp(10px, 1vw, 13px);
+    color: var(--text);
+    line-height: 1.4;
+    white-space: nowrap;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    .hero-stats {
+        gap: 8px;
+    }
+
+    .stat-item strong {
+        height: 65px;
+        max-width: 85px;
+        border-radius: 15px;
+        font-size: 25px;
+    }
+
+    .stat-item span {
+        font-size: 9px;
+        white-space: normal;
+    }
+}
 
 /* ========================================
    GENERAL SECTION SETTINGS
