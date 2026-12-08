@@ -199,22 +199,26 @@ button {
     margin-bottom: 35px;
 }
 
-/* HERO STATS */
+
+/* ========================================
+   HERO STATS
+======================================== */
+
 .hero-stats {
     display: flex;
     flex-wrap: nowrap;
     align-items: flex-start;
     justify-content: flex-start;
-    gap: clamp(12px, 2.5vw, 35px);
-    margin-top: 35px;
+    gap: clamp(10px, 1.5vw, 22px);
+    margin-top: 25px;
     width: 100%;
 }
 
 /* STAT ITEMS */
 .stat-item {
-    flex: 1;
+    flex: 0 1 auto;
     min-width: 0;
-    text-align: center;
+    text-align: left;
 }
 
 /* NUMBER SHAPES */
@@ -223,52 +227,59 @@ button {
     align-items: center;
     justify-content: center;
 
-    width: 100%;
-    max-width: 110px;
-    height: 80px;
-    margin: 0 auto 12px;
-    padding: 10px;
+    width: 75px;
+    height: 60px;
+    margin: 0 0 8px;
+    padding: 8px;
 
-    background: var(--sweet-green) !important;
+    background: var(--soft-green);
     color: var(--deep-green);
 
-    border-radius: 20px;
+    border-radius: 14px;
 
-    font-size: clamp(25px, 3vw, 34px);
+    font-size: clamp(21px, 2vw, 26px);
     font-weight: 800;
     line-height: 1;
 
-    box-shadow: 0 6px 16px rgba(32, 61, 45, 0.10);
+    box-shadow: 0 3px 10px rgba(32, 61, 45, 0.06);
+
     transition: all 0.3s ease;
 }
 
-/* HOVER */
+/* HOVER EFFECT */
 .stat-item strong:hover {
-    transform: translateY(-4px);
-    background: var(--deep) !important;
-    box-shadow: 0 10px 22px rgba(32, 61, 45, 0.14);
+    transform: translateY(-3px);
+    background: var(--sweet-green) !important;
+    box-shadow: 0 6px 15px rgba(32, 61, 45, 0.12);
 }
 
 /* STAT LABELS */
 .stat-item span {
     display: block;
-    font-size: clamp(10px, 1vw, 13px);
+    font-size: clamp(9px, 0.85vw, 11px);
+    font-weight: 500;
     color: var(--text);
     line-height: 1.4;
+    text-align: left;
     white-space: nowrap;
 }
 
-/* MOBILE */
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
 @media (max-width: 480px) {
     .hero-stats {
-        gap: 8px;
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: flex-start;
     }
 
     .stat-item strong {
-        height: 65px;
-        max-width: 85px;
-        border-radius: 15px;
-        font-size: 25px;
+        width: 65px;
+        height: 52px;
+        font-size: 21px;
+        border-radius: 12px;
     }
 
     .stat-item span {
@@ -277,46 +288,6 @@ button {
     }
 }
 
-/* ========================================
-   GENERAL SECTION SETTINGS
-======================================== */
-
-.section {
-    padding: 95px 7%;
-}
-
-.section-heading {
-    max-width: 700px;
-    margin: 0 auto 50px;
-    text-align: center;
-}
-
-.eyebrow {
-    display: inline-block;
-    color: var(--sage);
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 3px;
-    margin-bottom: 12px;
-}
-
-.section-heading h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(32px, 4vw, 45px);
-    line-height: 1.2;
-    color: var(--deep-green);
-    margin-bottom: 13px;
-}
-
-.section-heading h2 span {
-    color: var(--sage);
-}
-
-.section-heading p {
-    font-size: 14px;
-    line-height: 1.8;
-    color: var(--muted);
-}
 
 
 
