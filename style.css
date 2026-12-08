@@ -206,22 +206,62 @@ button {
     margin-top: 35px;
 }
 
+
+/* ========================================
+   STAT ITEMS
+======================================== */
+
 .stat-item {
     text-align: center;
 }
+
+/* STAT NUMBER BOX */
 
 .stat-item strong {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 65px;
-    height: 65px;
+
+    min-width: 100px;
+    min-height: 85px;
+    padding: 12px 24px;
+
     background: var(--sage);
     color: var(--deep-green);
-    border-radius: 14px;
-    font-size: 28px;
-    margin-bottom: 10px;
+
+    border-radius: 20px;
+
+    font-size: 34px;
+    font-weight: 750;
+    line-height: 1;
+
+    margin-bottom: 14px;
+
+    box-shadow: 0 6px 16px rgba(32, 61, 45, 0.10);
+
+    transition: all 0.3s ease;
 }
+
+/* HOVER */
+
+.stat-item strong:hover {
+    transform: translateY(-4px);
+    background: var(--soft-green);
+    box-shadow: 0 10px 22px rgba(32, 61, 45, 0.14);
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .stat-item strong {
+        min-width: 85px;
+        min-height: 72px;
+        padding: 10px 18px;
+        font-size: 28px;
+        border-radius: 16px;
+    }
+}
+
 
 .stat-item span {
     display: block;
