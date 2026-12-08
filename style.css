@@ -206,21 +206,6 @@ button {
     margin-top: 35px;
 }
 
-
-/* ========================================
-   STAT ITEMS
-======================================== */
-
-/* ========================================
-   STATS
-======================================== */
-
-.stat-item {
-    text-align: center;
-}
-
-/* STAT NUMBER BOX */
-
 .stat-item strong {
     display: inline-flex;
     align-items: center;
@@ -230,110 +215,23 @@ button {
     min-height: 85px;
     padding: 12px 24px;
 
-    background-color: var(--light-green) !important;
+    background: var(--light-green) !important;
     color: var(--dark-green);
 
     border-radius: 20px;
-
     font-size: 36px;
     font-weight: 800;
     line-height: 1;
-
     margin-bottom: 14px;
 
-    box-shadow: 0 6px 16px rgba(32, 61, 45, 0.08);
-
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 6px 16px rgba(32, 61, 45, 0.10);
+    transition: all 0.3s ease;
 }
-
-/* HOVER - KEEP SAME LIGHT GREEN */
 
 .stat-item strong:hover {
-    background-color: var(--light-green) !important;
     transform: translateY(-4px);
-    box-shadow: 0 10px 22px rgba(32, 61, 45, 0.12);
-}
-
-/* STAT LABEL */
-
-.stat-item span {
-    display: block;
-    font-size: 13px;
-    color: var(--text);
-}
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-    .stat-item strong {
-        min-width: 85px;
-        min-height: 72px;
-        padding: 10px 18px;
-        font-size: 28px;
-        border-radius: 16px;
-    }
-
-    .stat-item span {
-        font-size: 12px;
-    }
-}
-
-
-
-/* TABLET */
-@media (max-width: 900px) {
-    .hero {
-        grid-template-columns: 1fr;
-        text-align: center;
-        padding: 75px 7%;
-        gap: 40px;
-    }
-
-    .hero-content {
-        margin: auto;
-    }
-
-    .hero-description {
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .hero-stats {
-        justify-content: center;
-    }
-
-    .hero-image {
-        justify-self: center;
-    }
-}
-
-/* MOBILE */
-@media (max-width: 500px) {
-    .hero-name {
-        font-size: 50px;
-        letter-spacing: -2px;
-    }
-
-    .hero-position {
-        font-size: 15px;
-        line-height: 1.8;
-    }
-
-    .hero-description {
-        font-size: 15px;
-    }
-
-    .hero-stats {
-        gap: 20px;
-    }
-
-    .stat-item strong {
-        font-size: 29px;
-    }
-
-    .stat-item span {
-        font-size: 11px;
-    }
+    background: var(--light-green) !important;
+    box-shadow: 0 10px 22px rgba(32, 61, 45, 0.14);
 }
 
 
