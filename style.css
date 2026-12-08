@@ -569,7 +569,6 @@ button {
 
 
 
-
 /* ========================================
    TOOLS GRID - PREMIUM DESIGN
 ======================================== */
@@ -581,7 +580,7 @@ button {
 
     display: grid;
     grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 18px;
+    gap: 16px;
 }
 
 /* ========================================
@@ -590,29 +589,25 @@ button {
 
 .tool-item {
     min-width: 0;
-    min-height: 150px;
+    min-height: 145px;
 
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 16px;
+    gap: 13px;
 
-    padding: 22px 12px;
+    padding: 18px 10px;
 
     background: #FFFFFF;
     border: 1px solid rgba(49, 91, 67, 0.10);
-    border-radius: 18px;
+    border-radius: 16px;
 
     text-align: center;
 
-    box-shadow: 0 3px 12px rgba(32, 61, 45, 0.035);
+    box-shadow: 0 3px 12px rgba(32, 61, 45, 0.04);
 
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease,
-        border-color 0.3s ease,
-        background 0.3s ease;
+    transition: all 0.3s ease;
 }
 
 /* ========================================
@@ -620,8 +615,9 @@ button {
 ======================================== */
 
 .tool-logo {
-    width: 62px;
-    height: 62px;
+    width: 68px;
+    height: 68px;
+    flex-shrink: 0;
 
     display: flex;
     align-items: center;
@@ -629,16 +625,18 @@ button {
 
     padding: 10px;
 
-    background: #F8FAF7;
+    background: #F4F8F2;
     border: 1px solid rgba(49, 91, 67, 0.07);
-    border-radius: 15px;
+    border-radius: 16px;
 
-    transition:
-        transform 0.3s ease,
-        background 0.3s ease;
+    overflow: hidden;
+
+    transition: all 0.3s ease;
 }
 
-/* ACTUAL BRAND LOGOS */
+/* ========================================
+   BRAND LOGOS
+======================================== */
 
 .tool-logo img {
     display: block;
@@ -646,13 +644,19 @@ button {
     width: 100%;
     height: 100%;
 
-    max-width: 44px;
-    max-height: 44px;
+    max-width: 48px;
+    max-height: 48px;
 
     object-fit: contain;
     object-position: center;
 
+    flex-shrink: 0;
+
+    opacity: 1;
+    visibility: visible;
+
     filter: none;
+
     transition: transform 0.3s ease;
 }
 
@@ -661,12 +665,18 @@ button {
 ======================================== */
 
 .tool-item span {
+    display: block;
+    width: 100%;
+
     color: var(--dark-green);
 
-    font-size: 12px;
+    font-size: 11.5px;
     font-weight: 650;
     line-height: 1.4;
-    letter-spacing: 0.15px;
+    letter-spacing: 0.1px;
+
+    text-align: center;
+    overflow-wrap: break-word;
 
     transition: color 0.3s ease;
 }
@@ -676,17 +686,19 @@ button {
 ======================================== */
 
 .tool-item:hover {
-    transform: translateY(-6px);
+    transform: translateY(-5px);
 
     background: #FFFFFF;
     border-color: rgba(143, 191, 145, 0.7);
 
-    box-shadow: 0 12px 30px rgba(32, 61, 45, 0.09);
+    box-shadow: 0 10px 25px rgba(32, 61, 45, 0.09);
 }
 
 .tool-item:hover .tool-logo {
     background: var(--light-green);
-    transform: scale(1.05);
+    border-color: rgba(143, 191, 145, 0.35);
+
+    transform: translateY(-2px);
 }
 
 .tool-item:hover .tool-logo img {
@@ -708,7 +720,12 @@ button {
     }
 
     .tool-item {
-        min-height: 140px;
+        min-height: 135px;
+    }
+
+    .tool-logo {
+        width: 64px;
+        height: 64px;
     }
 }
 
@@ -723,28 +740,53 @@ button {
     }
 
     .tool-item {
-        min-height: 125px;
-        padding: 16px 8px;
-        gap: 12px;
-        border-radius: 14px;
+        min-height: 120px;
+        padding: 14px 6px;
+        gap: 10px;
+        border-radius: 13px;
     }
 
     .tool-logo {
-        width: 52px;
-        height: 52px;
+        width: 56px;
+        height: 56px;
         padding: 8px;
-        border-radius: 12px;
+        border-radius: 13px;
     }
 
     .tool-logo img {
-        max-width: 38px;
-        max-height: 38px;
+        max-width: 40px;
+        max-height: 40px;
     }
 
     .tool-item span {
-        font-size: 11px;
+        font-size: 10.5px;
     }
 }
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 380px) {
+    .tools-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .tool-item {
+        min-height: 115px;
+    }
+
+    .tool-logo {
+        width: 54px;
+        height: 54px;
+    }
+}
+
+
+
+
+
 
 
 
