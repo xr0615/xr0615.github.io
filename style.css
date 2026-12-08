@@ -226,7 +226,7 @@ button {
     min-height: 85px;
     padding: 12px 24px;
 
-    background: var(--sage);
+    background: var(--light-green);
     color: var(--deep-green);
 
     border-radius: 20px;
