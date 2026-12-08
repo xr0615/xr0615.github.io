@@ -160,10 +160,6 @@ button {
     margin: 0 0 20px;
 }
 
-.highlight-name {
-    color: var(--sage);
-}
-
 /* PROFESSIONAL POSITION */
 .hero-position {
     font-size: clamp(18px, 2vw, 25px);
