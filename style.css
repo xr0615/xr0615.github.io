@@ -524,12 +524,10 @@ button {
 .tool-logo {
     width: 58px;
     height: 58px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
-    background: #F8FAF7;
+    background: var(--sage);
     border-radius: 15px;
 }
 
