@@ -522,18 +522,18 @@ button {
 /* LOGO */
 
 .tool-logo {
-    width: 58px;
-    height: 58px;
+    width: 44px;
+    height: 44px;
     display: flex;
     align-items: center;
     justify-content: center;
     background: var(--sage);
-    border-radius: 15px;
+    border-radius: 10px;
 }
 
 .tool-logo img {
-    width: 34px;
-    height: 34px;
+    width: 27px;
+    height: 27px;
     object-fit: contain;
 }
 
