@@ -162,17 +162,17 @@ button {
 
 /* PROFESSIONAL POSITION */
 .hero-position {
-    font-size: clamp(16px, 2vw, 25px);
-    line-height: 1.6;
+    font-size: clamp(13px, 1.5vw, 19px);
+    line-height: 1.5;
     font-weight: 600;
     color: var(--dark-green);
-    letter-spacing: 0.5px;
+    letter-spacing: 0.4px;
     margin: 0 0 20px;
 }
 
 .hero-position span {
     color: var(--sage);
-    padding: 0 4px;
+    padding: 0 3px;
 }
 
 /* DESCRIPTION */
