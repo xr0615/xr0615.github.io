@@ -231,7 +231,7 @@ button {
 
 .stat-item strong:hover {
     transform: translateY(-4px);
-    background: var( --sweet-green) !important;
+    background: var( ---sage) !important;
     box-shadow: 0 10px 22px rgba(32, 61, 45, 0.14);
 }
 
