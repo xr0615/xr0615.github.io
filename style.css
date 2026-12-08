@@ -211,6 +211,10 @@ button {
    STAT ITEMS
 ======================================== */
 
+/* ========================================
+   STATS
+======================================== */
+
 .stat-item {
     text-align: center;
 }
@@ -226,28 +230,36 @@ button {
     min-height: 85px;
     padding: 12px 24px;
 
-    background: var(--light-green);
-    color: var(--deep-green);
+    background-color: var(--light-green) !important;
+    color: var(--dark-green);
 
     border-radius: 20px;
 
-    font-size: 34px;
-    font-weight: 750;
+    font-size: 36px;
+    font-weight: 800;
     line-height: 1;
 
     margin-bottom: 14px;
 
-    box-shadow: 0 6px 16px rgba(32, 61, 45, 0.10);
+    box-shadow: 0 6px 16px rgba(32, 61, 45, 0.08);
 
-    transition: all 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* HOVER */
+/* HOVER - KEEP SAME LIGHT GREEN */
 
 .stat-item strong:hover {
+    background-color: var(--light-green) !important;
     transform: translateY(-4px);
-    background: var(--light-green);
-    box-shadow: 0 10px 22px rgba(32, 61, 45, 0.14);
+    box-shadow: 0 10px 22px rgba(32, 61, 45, 0.12);
+}
+
+/* STAT LABEL */
+
+.stat-item span {
+    display: block;
+    font-size: 13px;
+    color: var(--text);
 }
 
 /* MOBILE */
@@ -260,48 +272,13 @@ button {
         font-size: 28px;
         border-radius: 16px;
     }
+
+    .stat-item span {
+        font-size: 12px;
+    }
 }
 
 
-.stat-item span {
-    display: block;
-    color: var(--light-green);
-    font-size: 13px;
-}
-
-.stat-item strong {
-    font-size: 36px;
-    font-weight: 800;
-    color: var(--dark-green);
-}
-
-.stat-item span {
-    font-size: 13px;
-    color: var(--text);
-}
-
-/* IMAGE */
-.hero-image {
-    width: 100%;
-    max-width: 420px;
-    justify-self: end;
-}
-
-.image-frame {
-    width: 100%;
-    aspect-ratio: 4 / 5;
-    overflow: hidden;
-    border-radius: 180px 180px 20px 20px;
-    border: 8px solid white;
-    box-shadow: 0 20px 50px rgba(32, 61, 45, 0.12);
-}
-
-.image-frame img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 30%;
-}
 
 /* TABLET */
 @media (max-width: 900px) {
