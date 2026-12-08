@@ -165,7 +165,7 @@ button {
     font-size: clamp(18px, 2vw, 25px);
     line-height: 1.6;
     font-weight: 800;
-    color: var(sage);
+    color: var(--sage);
     letter-spacing: 0.5px;
     margin: 0 0 25px;
 }
