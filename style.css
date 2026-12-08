@@ -319,72 +319,218 @@ button {
 }
 
 
+
 /* ========================================
-   SERVICES
+   SERVICES SECTION
 ======================================== */
 
 .services {
-    background: var(--light-green);
+    background: var(--cream);
+    padding: 100px 8%;
 }
 
-.service-grid {
-    max-width: 1200px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 20px;
+/* SECTION HEADING */
+
+.services .section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
 }
 
-.service-card {
-    min-height: 255px;
-    padding: 30px 25px;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 16px;
-
-    transition: 0.3s ease;
-}
-
-.service-card:hover {
-    transform: translateY(-7px);
-    box-shadow: var(--shadow);
-    border-color: var(--sage);
-}
-
-.service-number {
-    font-size: 13px;
-    font-weight: 800;
+.services .eyebrow {
+    display: inline-block;
     color: var(--sage);
-    margin-bottom: 23px;
-}
-
-.service-card h3 {
-    font-size: 19px;
-    line-height: 1.4;
-    color: var(--deep-green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
     margin-bottom: 12px;
 }
 
+.services .section-heading h2 {
+    font-size: clamp(32px, 4vw, 46px);
+    color: var(--deep-green);
+    font-weight: 850;
+    margin-bottom: 14px;
+}
+
+.services .section-heading h2 span {
+    color: var(--sage);
+}
+
+.services .section-heading p {
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* SERVICES GRID */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* SERVICE CARD */
+
+.service-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+    background: var(--white);
+    padding: 32px 28px;
+    min-height: 310px;
+
+    border: 1px solid rgba(49, 91, 67, 0.10);
+    border-radius: 20px;
+
+    box-shadow: 0 8px 25px rgba(32, 61, 45, 0.04);
+
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease,
+                border-color 0.35s ease;
+
+    overflow: hidden;
+}
+
+/* TOP ACCENT */
+
+.service-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: var(--sage);
+    transition: width 0.35s ease;
+}
+
+.service-card:hover::before {
+    width: 100%;
+}
+
+/* HOVER EFFECT */
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--sage);
+    box-shadow: 0 18px 40px rgba(32, 61, 45, 0.12);
+}
+
+/* SERVICE NUMBER */
+
+.service-number {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: var(--sage);
+    margin-bottom: 24px;
+}
+
+/* SERVICE ICON */
+
+.service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 52px;
+    height: 52px;
+
+    background: var(--light-green);
+    color: var(--dark-green);
+
+    border-radius: 15px;
+
+    font-size: 24px;
+    font-weight: 800;
+
+    margin-bottom: 22px;
+
+    transition: transform 0.35s ease,
+                background 0.35s ease;
+}
+
+.service-card:hover .service-icon {
+    transform: rotate(-6deg) scale(1.08);
+    background: var(--sweet-green);
+}
+
+/* SERVICE TITLE */
+
+.service-card h3 {
+    color: var(--deep-green);
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+/* SERVICE DESCRIPTION */
+
 .service-card p {
+    color: var(--text);
     font-size: 13px;
     line-height: 1.8;
-    color: var(--muted);
-    margin-bottom: 20px;
+    margin-bottom: 24px;
 }
+
+/* SERVICE TAG */
 
 .service-tag {
     display: inline-block;
+    align-self: flex-start;
+
     margin-top: auto;
+    padding: 7px 13px;
+
     background: var(--light-green);
     color: var(--dark-green);
-    border-radius: 30px;
-    padding: 7px 12px;
+
+    border-radius: 50px;
+
     font-size: 10px;
-    font-weight: 700;
+    font-weight: 750;
+    letter-spacing: 0.4px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 900px) {
+    .service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .services {
+        padding: 80px 6%;
+    }
+}
+
+@media (max-width: 600px) {
+    .service-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .services {
+        padding: 65px 6%;
+    }
+
+    .service-card {
+        min-height: 270px;
+        padding: 27px 24px;
+    }
+
+    .services .section-heading {
+        margin-bottom: 35px;
+    }
 }
 
 
